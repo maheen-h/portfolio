@@ -1,9 +1,9 @@
 import { Page, SectionHeading, LinkedInButton } from '../components/Layout';
-import { FilterChips, ProjectMosaic, matches, useProjectFilter } from '../components/Projects';
-import { projects, getProject } from '../content/projects';
+import { ProjectTile } from '../components/Projects';
+import { getProject } from '../content/projects';
 import { site } from '../content/site';
 import { creditLabel, type Credit } from '../content/types';
-import { demos, featuredDemo } from '../content/lab';
+import { featuredDemo } from '../content/lab';
 
 const proof: { figure: string; label: string; slug?: string; credit: Credit }[] = [
   { figure: '16 wks', label: 'To an internal MVP of an AI financial planning platform', slug: 'global-pathways-ai', credit: 'led' },
@@ -53,9 +53,13 @@ const groups: { name: string; line: string; result: string; items: Capability[] 
   },
 ];
 
+const featured = [
+  { slug: 'global-pathways-ai', pillar: 'AI financial planning' },
+  { slug: 'bm-distributor', pillar: 'Payments and checkout' },
+  { slug: 'jetsweat', pillar: 'SaaS operations and ERP' },
+];
+
 export default function Home() {
-  const [filter, setFilter] = useProjectFilter();
-  const count = projects.filter((p) => matches(p, filter)).length;
 
   return (
     <Page>
@@ -106,16 +110,43 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Project discovery */}
-      <section className="border-t border-rule pt-12 sm:pt-16" aria-labelledby="work-heading">
-        <SectionHeading id="work-heading" title="Selected work" intro="Six products, each with the problem, the decision and the result.">
-          <FilterChips value={filter} onChange={setFilter} count={count} />
+      {/* Product Lab: the working prototype first */}
+      <section className="border-t border-rule pt-12 sm:pt-14" aria-labelledby="lab-heading">
+        <SectionHeading id="lab-heading" title="Try it: a working prototype" intro="Change a household’s savings, priorities or timing and watch the routes, costs and funding gaps recalculate.">
+          <a href="#lab" className="inline-flex min-h-11 items-center rounded-full border border-ink/20 px-4 text-[14px] font-medium hover:border-ink/60">Open the Lab</a>
         </SectionHeading>
-        <ProjectMosaic projects={projects} filter={filter} />
+        <a href={featuredDemo.href} className="grid gap-4 rounded-[10px] border border-ledger/40 bg-tile p-6 transition-colors hover:border-ledger md:grid-cols-[1fr_1.2fr] md:gap-10 sm:p-8">
+          <div>
+            <p className="inline-block rounded-full bg-ledger px-3 py-1 text-[13px] font-medium text-night">{featuredDemo.label}</p>
+            <h3 className="display mt-3 text-[24px] font-semibold leading-tight tracking-[-0.02em]">{featuredDemo.name}</h3>
+          </div>
+          <div>
+            <p className="text-[15px] leading-relaxed text-ink/80">{featuredDemo.description}</p>
+            <p className="mt-4 text-[14px] font-medium text-ledger">Open the prototype</p>
+          </div>
+        </a>
+      </section>
+
+      {/* Three featured case studies, one per part of the positioning */}
+      <section className="mt-20 border-t border-rule pt-12 sm:pt-14" aria-labelledby="work-heading">
+        <SectionHeading id="work-heading" title="Selected work" intro="Planning, payments and operations: three products, each with the problem, the decision and the result.">
+          <a href="#work" className="inline-flex min-h-11 items-center rounded-full border border-ink/20 px-4 text-[14px] font-medium hover:border-ink/60">See all six projects</a>
+        </SectionHeading>
+        <ul className="grid gap-x-8 gap-y-12 md:grid-cols-3 lg:gap-x-10">
+          {featured.map(({ slug, pillar }) => {
+            const p = getProject(slug)!;
+            return (
+              <li key={slug}>
+                <p className="mb-3 text-[13.5px] font-medium text-ledger">{pillar}</p>
+                <ProjectTile p={p} ratio="4 / 3" />
+              </li>
+            );
+          })}
+        </ul>
       </section>
 
       {/* Capabilities, each shown through real projects */}
-      <section className="mt-24 border-t border-rule pt-12 sm:pt-16" aria-labelledby="capabilities">
+      <section className="mt-20 border-t border-rule pt-12 sm:pt-14" aria-labelledby="capabilities">
         <SectionHeading id="capabilities" title="What I bring to a product team" intro="Each links to the project that proves it." />
         <div className="grid gap-5 lg:grid-cols-3">
           {groups.map((g) => (
@@ -146,34 +177,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Product Lab */}
-      <section className="mt-24 border-t border-rule pt-12 sm:pt-16" aria-labelledby="lab-heading">
-        <SectionHeading id="lab-heading" title="Product Lab" intro="Working prototypes. Start with the relocation planner.">
-          <a href="#lab" className="inline-flex min-h-11 items-center rounded-full border border-ink/20 px-4 text-[14px] font-medium hover:border-ink/60">Open the Lab</a>
-        </SectionHeading>
-        <a href={featuredDemo.href} className="mb-5 grid gap-4 rounded-[10px] border border-ledger/40 bg-tile p-6 transition-colors hover:border-ledger md:grid-cols-[1fr_1.2fr] md:gap-10 sm:p-8">
-          <div>
-            <p className="inline-block rounded-full bg-ledger px-3 py-1 text-[13px] font-medium text-night">{featuredDemo.label}</p>
-            <h3 className="display mt-3 text-[24px] font-semibold leading-tight tracking-[-0.02em]">{featuredDemo.name}</h3>
-          </div>
-          <div>
-            <p className="text-[15px] leading-relaxed text-ink/80">{featuredDemo.description}</p>
-            <p className="mt-4 text-[14px] font-medium text-ledger">Open the prototype</p>
-          </div>
-        </a>
-        <ul className="grid gap-5 md:grid-cols-3">
-          {demos.map((d) => (
-            <li key={d.id}>
-              <a href="#lab" className="block h-full rounded-[10px] border border-rule bg-tile p-6 transition-colors hover:border-ledger/60">
-                <p className="text-[13px] text-muted">{d.provenance === 'original' ? 'Based on original work' : 'Rebuilt for this site'}</p>
-                <h3 className="display mt-2 text-[22px] font-semibold tracking-[-0.02em]">{d.name}</h3>
-                <p className="mt-2 text-[15px] leading-relaxed text-ink/80">{d.principle}</p>
-                <p className="mt-4 text-[13px] text-muted">In build</p>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </section>
     </Page>
   );
 }
