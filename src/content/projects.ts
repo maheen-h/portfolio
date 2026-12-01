@@ -7,18 +7,18 @@ const ggu: Record<string, Source> = {
 };
 const utsc: Source = { label: 'UTSC: Hacking personal finance (February 2016)', url: 'https://utsc.utoronto.ca/news-events/archived/hacking-personal-finance' };
 
-export const projects: CaseStudy[] = [
+const all: CaseStudy[] = [
   {
     slug: 'global-pathways-ai',
     org: 'Global Pathways AI',
-    title: 'Building an AI career and financial planning platform from zero to one',
+    title: 'Building an AI career and financial planning platform from zero to one in 16 weeks',
     role: 'AI Product Manager',
     period: 'May 2026 to present',
     year: 2026,
     tier: 'major',
     pillars: ['judgment', 'technical', 'impact'],
     domains: ['ai', 'fin'],
-    short: '0-to-1 AI platform for career and financial planning',
+    short: '0-to-1 AI financial planning platform in 16 weeks',
     proves: 'Zero-to-one AI delivery for financial decisions, with a team built from scratch and an architecture call made on accuracy.',
     summary:
       'A B2B and B2C platform that helps students and early-career professionals choose a path, see what it will cost and plan how to pay for it. I hired and led a distributed team of 10+ and delivered an internal MVP in 16 weeks.',
@@ -45,6 +45,7 @@ export const projects: CaseStudy[] = [
       'Built synthetic user personas and evaluation datasets, and oversaw the engineering team’s model training and AI evals, with KPIs and OKRs tying model accuracy and recommendation quality to user needs.',
       'Owned the B2B analytics dashboard, an embedded beta-feedback widget, and role-based access across investors, B2B partners and free and premium users.',
       'Led the engineering integration of generative AI tools, APIs and LLM interfaces into product workflows.',
+      'Worked with the CEO on the business model: free and premium tiers, and referral partnerships with universities, lenders and career coaches.',
     ],
     decision: {
       question: 'How should the product make its recommendations?',
@@ -55,6 +56,11 @@ export const projects: CaseStudy[] = [
       why: 'Accurate recommendations were the reason the product existed, so I recommended moving to the approach that was more accurate.',
       cost: 'Less room to customize the model’s behavior. I judged that an acceptable trade for accuracy.',
     },
+    businessModel: [
+      'Free tier: a simple report. Premium: more hands-on support from AI and human mentors.',
+      'B2B partners, including universities, lenders and career coaches, get access to a pool of warm prospective clients: students looking to study and upskill.',
+      'With the CEO, I designed the partner model so every side wins: discounts and priority service for users, new clients for partners, and referral fees for Global Pathways AI.',
+    ],
     execution: [
       'Resolved technical architecture bottlenecks that were slowing delivery.',
       'Shaped UX and interaction patterns across the chat and form features, using data analysis to inform improvements.',
@@ -66,7 +72,7 @@ export const projects: CaseStudy[] = [
       { figure: '10+', text: 'People hired, trained and led across engineering and design.', credit: 'owned' },
     ],
     limits: [
-      'This is an internal MVP with a waitlist, not yet a public launch, so there are no user outcome metrics to report yet.',
+      'This is an internal MVP with a waitlist, ahead of a planned pilot with the University of Mumbai, so there are no user outcome metrics to report yet.',
     ],
   },
   {
@@ -76,7 +82,7 @@ export const projects: CaseStudy[] = [
     role: 'AI Product Manager',
     period: 'September to December 2025',
     year: 2025,
-    tier: 'major',
+    tier: 'supporting',
     pillars: ['judgment', 'impact'],
     domains: ['ai'],
     short: 'An AI pilot for a university under revenue pressure',
@@ -156,14 +162,14 @@ export const projects: CaseStudy[] = [
   {
     slug: 'bm-distributor',
     org: 'B&M Distributor',
-    title: 'Making B2B ordering simpler, from catalog to checkout',
+    title: 'Making B2B ordering simpler across 200+ SKUs, from catalog to checkout',
     role: 'Digital Product Manager',
     period: 'June 2022 to April 2024',
     year: 2024,
     tier: 'major',
     pillars: ['judgment', 'impact'],
     domains: ['fin'],
-    short: 'B2B ordering and checkout, from concept to launch',
+    short: 'B2B ordering and Stripe checkout for 200+ SKUs',
     proves: 'B2B ordering workflows from concept to launch, with a roadmap prioritized on evidence.',
     summary:
       'I owned strategy and execution for a private B2B e-commerce platform supporting 200+ SKUs, from concept to launch, to simplify how business customers order and check out, and how orders are fulfilled.',
@@ -172,20 +178,23 @@ export const projects: CaseStudy[] = [
     stamp: '200+ SKUs online',
     card: {
       problem: 'Business customers needed a better way to order from a 200+ SKU catalog, and the team needed smoother fulfillment.',
-      role: 'Digital Product Manager. Owned strategy and execution from concept to launch.',
+      role: 'Digital Product Manager. Built the platform from scratch, from listings to Stripe checkout, and owned it to launch.',
       decision: 'Customer interviews, usability tests and data analysis located the friction in the ordering journey before features were chosen.',
-      outcome: 'Launched a private B2B e-commerce platform and delivered a 5-feature roadmap.',
+      outcome: 'Launched a private B2B e-commerce platform with Stripe payments, bulk purchasing, reorders and order tracking: faster ordering and streamlined tracking.',
       evidence: 'Customer interviews, usability testing and analysis of where users dropped out of the ordering journey.',
       relevance: 'Ordering and checkout workflows, conversion work and commercial product management.',
     },
     context: [
-      'B&M Distributor sells to business customers. The work was a private B2B e-commerce platform for its catalog of 200+ SKUs.',
+      'B&M Distributor sells to business customers. The work was a private B2B e-commerce platform for its catalog of 200+ SKUs, built from scratch.',
     ],
     problem: [
       'Digital ordering and fulfillment workflows needed improving: customers needed an easier way to order, and the business needed orders to flow through fulfillment more smoothly.',
     ],
     owned: [
       'End-to-end product strategy and execution, from conception to launch.',
+      'Built the platform from scratch: product listings, the purchase flow, Stripe payments and bulk purchasing.',
+      'Reorders and order tracking, so business customers could order again quickly and follow their orders.',
+      'Worked across warehouse, sales and engineering teams.',
       'The product roadmap: 5 key features across ordering, catalog and checkout, prioritized across concurrent project tracks.',
       'Translating research findings into technical product and UX improvements.',
     ],
@@ -200,6 +209,8 @@ export const projects: CaseStudy[] = [
     outcomes: [
       { figure: '200+', text: 'SKUs supported on the launched B2B e-commerce platform.', credit: 'owned' },
       { figure: '5', text: 'Key features delivered from a roadmap I prioritized.', credit: 'led' },
+      { text: 'Faster ordering for business customers, with bulk purchases and reorders.', credit: 'owned' },
+      { text: 'Streamlined order tracking.', credit: 'owned' },
     ],
   },
   {
@@ -209,7 +220,7 @@ export const projects: CaseStudy[] = [
     role: 'Product Owner',
     period: '2025, Next Generation Leaders Program',
     year: 2025,
-    tier: 'major',
+    tier: 'supporting',
     pillars: ['judgment', 'technical'],
     domains: ['ai', 'saas'],
     short: 'AI SaaS: a path to certification people finish',
@@ -307,7 +318,7 @@ export const projects: CaseStudy[] = [
     ],
     card: {
       problem: 'Fitness businesses were juggling separate tools for payments, scheduling, marketing and virtual classes.',
-      role: 'Product Designer. UX and UI across web, iOS and Android; user research; enterprise onboarding.',
+      role: 'Product Designer. Designed payments, billing, financial tracking and the owner dashboard across web, iOS and Android; enterprise onboarding.',
       decision: 'Designed one dashboard for owners: payments, scheduling, analytics, segmentation and live classes.',
       outcome: '4 features shipped. Helped win and personally onboarded two enterprise clients.',
       evidence: 'Interviews with gym owners, instructors and administrators, and usability sessions with pilot customers.',
@@ -320,7 +331,8 @@ export const projects: CaseStudy[] = [
       'Studio owners struggled with fragmented systems for payments, scheduling and marketing, and needed to keep client relationships going through virtual classes.',
     ],
     owned: [
-      'UX and UI design across web, iOS and Android, applying interaction design principles.',
+      'UX and UI design across web, iOS and Android: payments, billing, financial tracking, the owner dashboard, scheduling and live classes.',
+      'End-to-end payment flows for memberships, class packages and checkout.',
       'User interviews and usability testing with studio customers to find drop-offs in the user journey.',
       'Product demos, solution validation and enterprise onboarding across distributed teams.',
     ],
@@ -328,11 +340,84 @@ export const projects: CaseStudy[] = [
       methods: ['Interviews with gym owners, fitness instructors and administrators.', 'Usability sessions with pilot customers on dashboard flows, navigation and feature priority.'],
       findings: ['Owners wanted one centralized dashboard for their business, with strong virtual capabilities.'],
     },
+    approach: [
+      'Showed financial data in the owner dashboards the way a business owner reads it, drawing on my finance background at PwC and Citco.',
+      'Redesigned the landing page to compete more directly with larger players in the market.',
+    ],
     outcomes: [
       { figure: '4', text: 'Features shipped with distributed design teams.', credit: 'team' },
       { figure: '2', text: 'Enterprise clients I helped win and personally onboarded, in New York and San Francisco.', credit: 'owned' },
       { figure: '50+', text: 'Enterprise partners use Jetsweat’s platform.', credit: 'company' },
     ],
+  },
+  {
+    slug: 'citco',
+    org: 'Citco',
+    title: 'Cutting a week-long fund reporting cycle by 60%',
+    role: 'Fund Accountant, Private Equity and Real Estate Funds',
+    period: 'October 2018 to July 2020',
+    year: 2020,
+    tier: 'major',
+    pillars: ['impact', 'technical'],
+    domains: ['fin'],
+    short: 'Cutting a week-long fund reporting cycle by 60%',
+    proves: 'An accountant’s eye for where money workflows break, and the initiative to fix them.',
+    summary:
+      'Reporting for a new private equity client’s four funds took a full week of manual work. On my own initiative, I configured the accounting software and automated reconciliation, cutting the cycle by 60%.',
+    status: 'complete',
+    card: {
+      problem: 'A full week of manual work to reconcile, calculate NAV and prepare investor reports for a new private equity client’s four funds.',
+      role: 'Fund Accountant. Found the problem, designed the fix and built it, on my own initiative.',
+      decision: 'Fix the numbers at the source: rules in the accounting software, and reconciliation checks that net to zero.',
+      evidence: 'The accountants’ pain points, the reporting use cases, and what investors and LPs needed from the reports.',
+      outcome: '60% less time per reporting cycle. Audited, adopted by the whole fund team and still used after I left.',
+      relevance: 'Money workflows, automation and product thinking, before product management.',
+    },
+    panel: { bg: '#ebe6dd', dark: false },
+    context: [
+      'Citco is a fund administrator. As a fund accountant for private equity and real estate funds, I worked in Citco’s proprietary, AWS-based accounting platform.',
+      'A new private equity client brought four funds, each needing reconciliation, NAV calculations and investor reports.',
+    ],
+    problem: [
+      'The accounting software calculated NAV internally, but had no field for it. When data moved to Excel, only the raw line items came across, so the figures had to be rebuilt by hand.',
+      'Reconciliation, checking the numbers in Excel against the source system, needed a person at every step. Together, one reporting cycle took a full week.',
+    ],
+    evidence: {
+      methods: [
+        'Worked through the pain points with the accountants doing the reporting.',
+        'Mapped the different reporting use cases across the four funds.',
+        'Clarified what the client, its investors and LPs needed from the reports.',
+      ],
+      findings: [
+        'Most of the week went into recalculating figures the software already had, and into manual cross-checks.',
+        'Investors and LPs needed accurate reports, sooner.',
+      ],
+    },
+    decision: {
+      question: 'How do you cut a week-long reporting cycle without risking accuracy?',
+      options: [
+        { label: 'Keep rebuilding the numbers in Excel', note: 'No change to the system, but a full week of manual recalculation and a person checking every figure, every cycle.' },
+        { label: 'Fix the numbers at the source and automate the checks', note: 'Rules in the accounting software so exports to Excel and Word carry the correct NAV and calculated figures, plus checks that net to zero when everything is right.', chosen: true },
+      ],
+      why: 'The reports were what investors saw. Fixing the figures where they were calculated removed the manual rebuild, and zero-sum checks kept a person in the loop only to confirm every check showed 0.',
+      cost: 'Changing a live accounting setup meant manager and VP approval, and an audit for accuracy and compliance, before the team could rely on it.',
+    },
+    owned: [
+      'Spotted the problem and built the fix independently, as a personal initiative.',
+      'Configured rules in the proprietary accounting software so exports to Excel and Word carried correct NAV and calculated figures, from inputs such as revenue.',
+      'Built reconciliation checks in Excel that net to zero when every input and calculation is correct, so accountants only verify that each check shows 0.',
+    ],
+    execution: [
+      'Approved by managers and a VP.',
+      'Passed an audit for accuracy and compliance.',
+      'Adopted by every accountant working on the four funds.',
+    ],
+    outcomes: [
+      { figure: '60%', text: 'Less time per reporting cycle, down from a full week.', credit: 'owned' },
+      { figure: '4', text: 'Funds reported this way for a new private equity client.', credit: 'owned' },
+      { text: 'Used by the whole fund team, and still in use after I left the firm.', credit: 'owned' },
+    ],
+    limits: ['The client is not named, for confidentiality.'],
   },
   {
     slug: 'cub-financial',
@@ -384,5 +469,9 @@ export const projects: CaseStudy[] = [
     links: [utsc],
   },
 ];
+
+/** Featured first (planning, payments, fund operations), then the rest. */
+const order = ['global-pathways-ai', 'bm-distributor', 'citco', 'ggu-edvisor-ai', 'jetsweat', 'pmi-career-quest', 'cub-financial'];
+export const projects: CaseStudy[] = order.map((slug) => all.find((p) => p.slug === slug)!);
 
 export const getProject = (slug: string) => projects.find((p) => p.slug === slug);

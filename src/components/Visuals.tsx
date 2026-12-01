@@ -128,9 +128,44 @@ function BMIllustration() {
   );
 }
 
+/* Citco: rules in the accounting system feed a report; checks net to zero, so a person only confirms. */
+function CitcoIllustration() {
+  const ink = '#24221d', soft = 'rgba(36,34,29,.35)', faint = 'rgba(36,34,29,.14)', coral = '#c4472e';
+  return (
+    <svg viewBox="0 0 480 360" className="h-full w-full" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Diagram: rules configured in the accounting system calculate NAV before export, so the Excel and Word reports arrive with correct figures. Reconciliation checks net to zero when everything is right, so accountants only confirm each check shows 0.">
+      <g transform="translate(34 104)">
+        <rect width="128" height="112" rx="10" fill="#fbfaf6" stroke={ink} strokeWidth="1.5" />
+        {[0, 1, 2, 3].map((i) => <rect key={i} x="16" y={18 + i * 16} width={88 - i * 12} height="6" rx="3" fill={faint} />)}
+        <rect x="16" y="84" width="96" height="16" rx="4" fill={coral} />
+        <text x="64" y="96" textAnchor="middle" fontSize="11.5" fill="#fff" fontFamily="Inter" fontWeight="600">Rules: NAV</text>
+        <text x="64" y="136" textAnchor="middle" fontSize="15" fill="rgba(36,34,29,.7)" fontFamily="Inter">Accounting system</text>
+      </g>
+      <path d="M162 160 H 206" stroke={coral} strokeWidth="3" />
+      <path d="M200 153 L208 160 L200 167" fill="none" stroke={coral} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+      <g transform="translate(212 104)">
+        <rect width="112" height="112" rx="10" fill="#fbfaf6" stroke={ink} strokeWidth="1.5" />
+        {[0, 1, 2, 3, 4].map((r) => [0, 1, 2].map((c) => <rect key={`${r}${c}`} x={14 + c * 30} y={16 + r * 16} width="24" height="8" rx="2" fill={r === 4 ? ink : soft} opacity={r === 4 ? 0.85 : 1} />))}
+        <text x="56" y="136" textAnchor="middle" fontSize="15" fill="rgba(36,34,29,.7)" fontFamily="Inter">Excel and Word report</text>
+      </g>
+      <path d="M324 160 H 360" stroke={ink} strokeWidth="2" />
+      <g transform="translate(362 112)">
+        {[0, 1, 2].map((i) => (
+          <g key={i} transform={`translate(0 ${i * 34})`}>
+            <rect width="84" height="26" rx="13" fill="#fbfaf6" stroke={ink} strokeWidth="1.5" />
+            <text x="22" y="18" textAnchor="middle" fontSize="13" fill={ink} fontFamily="Inter" fontWeight="600">0</text>
+            <path d="M48 13 l6 6 l12 -12" fill="none" stroke={coral} strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+          </g>
+        ))}
+        <text x="42" y="128" textAnchor="middle" fontSize="15" fill="rgba(36,34,29,.7)" fontFamily="Inter">Checks</text>
+      </g>
+    </svg>
+  );
+}
+
 const illustrations: Record<string, () => ReactNode> = {
   'global-pathways-ai': GPIllustration,
   'bm-distributor': BMIllustration,
+  citco: CitcoIllustration,
 };
 
 /* ------------------------------------------------------------------ */

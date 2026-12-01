@@ -96,6 +96,8 @@ export interface CaseStudy {
   evidence?: { methods: string[]; findings: string[] };
   decision?: Decision;
   approach?: string[];
+  /** How the product makes money, where relevant */
+  businessModel?: string[];
   execution?: string[];
   outcomes?: Outcome[];
   limits?: string[];

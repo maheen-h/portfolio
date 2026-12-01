@@ -8,7 +8,7 @@ import { featuredDemo } from '../content/lab';
 const proof: { figure: string; label: string; slug?: string; credit: Credit }[] = [
   { figure: '16 wks', label: 'To an internal MVP of an AI financial planning platform', slug: 'global-pathways-ai', credit: 'led' },
   { figure: '40+', label: 'Courses now using the AI platform I piloted', slug: 'ggu-edvisor-ai', credit: 'contributed' },
-  { figure: '60%', label: 'Less processing time after I automated fund accounting', credit: 'owned' },
+  { figure: '60%', label: 'Less processing time after I automated fund accounting', slug: 'citco', credit: 'owned' },
   { figure: '2', label: 'First-place awards for an AI prototype', slug: 'pmi-career-quest', credit: 'team' },
 ];
 
@@ -47,7 +47,7 @@ const groups: { name: string; line: string; result: string; items: Capability[] 
     items: [
       { name: 'Financial planning and feasibility', proof: [{ slug: 'global-pathways-ai', text: 'financial planning, loan planning and education-funding workflows' }, { slug: 'cub-financial', text: 'a score for how well a degree fits a student’s finances' }] },
       { name: 'Payment and ordering workflows', proof: [{ slug: 'bm-distributor', text: 'B2B ordering and checkout across 200+ SKUs' }, { slug: 'jetsweat', text: 'payments and financial tracking in an operations and ERP platform' }] },
-      { name: 'Fund operations and financial systems', proof: [{ label: 'Citco', text: 'reconciliation, treasury, capital calls and NAV reporting on AWS-based financial platforms' }] },
+      { name: 'Fund operations and financial systems', proof: [{ slug: 'citco', text: 'reconciliation, NAV and investor reporting, automated to cut a week-long cycle by 60%' }] },
       { name: 'Launches and commercial impact', proof: [{ slug: 'bm-distributor', text: 'took a B2B platform from concept to launch' }, { slug: 'jetsweat', text: 'two enterprise clients onboarded' }] },
     ],
   },
@@ -56,7 +56,7 @@ const groups: { name: string; line: string; result: string; items: Capability[] 
 const featured = [
   { slug: 'global-pathways-ai', pillar: 'AI financial planning' },
   { slug: 'bm-distributor', pillar: 'Payments and checkout' },
-  { slug: 'jetsweat', pillar: 'SaaS operations and ERP' },
+  { slug: 'citco', pillar: 'Fund operations and automation' },
 ];
 
 export default function Home() {
@@ -129,8 +129,8 @@ export default function Home() {
 
       {/* Three featured case studies, one per part of the positioning */}
       <section className="mt-20 border-t border-rule pt-12 sm:pt-14" aria-labelledby="work-heading">
-        <SectionHeading id="work-heading" title="Selected work" intro="Planning, payments and operations: three products, each with the problem, the decision and the result.">
-          <a href="#work" className="inline-flex min-h-11 items-center rounded-full border border-ink/20 px-4 text-[14px] font-medium hover:border-ink/60">See all six projects</a>
+        <SectionHeading id="work-heading" title="Selected work" intro="Planning, payments and fund operations: three stories, each with the problem, the decision and the result.">
+          <a href="#work" className="inline-flex min-h-11 items-center rounded-full border border-ink/20 px-4 text-[14px] font-medium hover:border-ink/60">See all seven projects</a>
         </SectionHeading>
         <ul className="grid gap-x-8 gap-y-12 md:grid-cols-3 lg:gap-x-10">
           {featured.map(({ slug, pillar }) => {

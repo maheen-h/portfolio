@@ -247,6 +247,7 @@ export default function CaseStudy({ project: p }: { project: CS }) {
             {p.owned?.length ? <Panel><SubHead>What I owned</SubHead><Bullets items={p.owned} /></Panel> : null}
             {p.execution?.length ? <Panel><SubHead>How it was delivered</SubHead><Bullets items={p.execution} /></Panel> : null}
           </div>
+          {p.businessModel?.length ? <Panel><SubHead>Business model</SubHead><Bullets items={p.businessModel} /></Panel> : null}
           {x.details && (
             <details className="group rounded-[10px] border border-rule bg-sheet">
               <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between px-5 text-[15.5px] font-medium sm:px-7 [&::-webkit-details-marker]:hidden">
