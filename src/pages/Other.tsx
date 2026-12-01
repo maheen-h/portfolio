@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { Page } from '../components/Layout';
 import { ButtonLink } from '../components/Bits';
-import { demos, featuredDemo, type Demo } from '../content/lab';
+import { featuredDemo } from '../content/lab';
 import { getProject } from '../content/projects';
 import { site } from '../content/site';
 
@@ -16,25 +16,13 @@ function PageHeader({ title, children, wide }: { title: string; children?: React
 
 /* ---------- Product Lab ---------- */
 
-function DemoEntry({ d }: { d: Demo }) {
-  const related = d.relatedSlug ? getProject(d.relatedSlug) : undefined;
-  return (
-    <li className="grid gap-6 border-t border-rule py-10 md:grid-cols-[1fr_1.2fr] md:gap-12">
-      <div>
-        <h3 className="display text-[1.75rem] font-semibold tracking-tight">{d.name}</h3>
-        <p className="mt-3 font-serif text-[1.15rem] italic leading-snug text-ledger">{d.principle}</p>
-      </div>
-      <div className="text-[15px] leading-relaxed">
-        <p>{d.what}</p>
-        <p className="mt-4 text-muted">{d.provenanceLong}</p>
-        {related && (
-          <p className="mt-4">Related case study: <a className="link font-medium" href={`#work-${related.slug}`}>{related.org}</a></p>
-        )}
-        <p className="mt-5 inline-block rounded-full border border-dashed border-ink/30 px-3 py-1 text-[13px] text-muted">In build for the next release</p>
-      </div>
-    </li>
-  );
-}
+
+const highlights = [
+  'Financial planning: costs, savings and funding gaps for each route',
+  'Personalized to each household’s finances, family and priorities',
+  'Rankings that recalculate as inputs change, with the reasons shown',
+  'A step-by-step roadmap and a downloadable report',
+];
 
 function FeaturedEntry() {
   const d = featuredDemo;
@@ -44,6 +32,11 @@ function FeaturedEntry() {
       <div>
         <p className="inline-block rounded-full bg-ledger px-3 py-1 text-[13px] font-medium text-night">{d.label}</p>
         <h3 className="display mt-4 text-[1.75rem] font-semibold leading-tight tracking-tight">{d.name}</h3>
+        <ul className="mt-6 space-y-2.5 text-[15px] text-ink/85" aria-label="What it shows">
+          {highlights.map((h) => (
+            <li key={h} className="flex gap-3"><span className="mt-[0.6em] h-1.5 w-1.5 shrink-0 rounded-full bg-ledger" aria-hidden="true" />{h}</li>
+          ))}
+        </ul>
       </div>
       <div className="text-[15px] leading-relaxed">
         <p>{d.description}</p>
@@ -58,25 +51,10 @@ function FeaturedEntry() {
 }
 
 export function Lab() {
-  const original = demos.filter((d) => d.provenance === 'original');
-  const rebuilt = demos.filter((d) => d.provenance === 'reconstructed');
   return (
     <Page>
-      <PageHeader title="Product Lab">
-        <p>Interactive demos, each built to make one product principle tangible. I keep two kinds apart: implementations based on original work, and demos rebuilt for this site to show how I think.</p>
-      </PageHeader>
-      <section aria-labelledby="featured" className="mb-12">
-        <h2 id="featured" className="pb-2 font-serif text-xl font-semibold">Featured</h2>
-        <FeaturedEntry />
-      </section>
-      <section aria-labelledby="original">
-        <h2 id="original" className="pb-2 font-serif text-xl font-semibold">Based on original work</h2>
-        <ul>{original.map((d) => <DemoEntry key={d.id} d={d} />)}</ul>
-      </section>
-      <section className="mt-12" aria-labelledby="rebuilt">
-        <h2 id="rebuilt" className="pb-2 font-serif text-xl font-semibold">Rebuilt for this site</h2>
-        <ul>{rebuilt.map((d) => <DemoEntry key={d.id} d={d} />)}</ul>
-      </section>
+      <PageHeader title="Product Lab" />
+      <FeaturedEntry />
     </Page>
   );
 }
