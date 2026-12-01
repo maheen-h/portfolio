@@ -1,6 +1,6 @@
 export const site = {
   name: 'Maheen Hassan',
-  headline: 'I build AI-powered SaaS and cloud products that simplify financial planning and payments, from concept to launch.',
+  headline: 'Building AI-powered products and cloud-based SaaS platforms that simplify B2B and B2C financial planning and payments.',
   linkedin: 'https://www.linkedin.com/in/mhassan05/',
   linkedinLabel: 'linkedin.com/in/mhassan05',
 };
@@ -13,6 +13,5 @@ export const nav = [
   { href: '#work', label: 'Work' },
   { href: '#lab', label: 'Product Lab' },
   { href: '#about', label: 'About' },
-  { href: '#resume', label: 'Resume' },
   { href: '#contact', label: 'Contact' },
 ];

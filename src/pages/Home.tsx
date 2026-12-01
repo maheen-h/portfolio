@@ -60,39 +60,44 @@ export default function Home() {
   return (
     <Page>
       {/* Who I am, what makes me different, and the proof */}
-      <section className="grid gap-10 pb-16 pt-12 sm:pt-16 lg:grid-cols-12 lg:items-stretch lg:gap-12 lg:pb-20 lg:pt-20" aria-labelledby="hero-title">
-        <div className="flex flex-col justify-center lg:col-span-7">
-          <p className="text-[15px] text-muted">Maheen Hassan — AI Product Manager</p>
-          <h1 id="hero-title" tabIndex={-1} className="display mt-4 text-[42px] font-semibold leading-[1.02] outline-none sm:text-[58px] lg:text-[64px]">
+      <section className="grid gap-8 pb-12 pt-10 sm:pt-12 lg:grid-cols-12 lg:items-center lg:gap-10 lg:pb-14 lg:pt-14" aria-labelledby="hero-title">
+        <div className="flex flex-col justify-center lg:col-span-8">
+          <p className="text-[15px] text-muted">Maheen Hassan — AI PM + Founding PM</p>
+          <h1 id="hero-title" tabIndex={-1} className="display mt-3 text-[42px] font-semibold leading-[1.02] outline-none sm:text-[58px] lg:text-[64px]">
             Turning complex money workflows into <em className="font-serif font-normal italic tracking-[-0.02em] text-ink/95">effortless products.</em>
           </h1>
-          <p className="mt-6 max-w-[30em] text-[20px] font-medium leading-snug text-ledger sm:text-[22px]">
-            I build AI-powered SaaS and cloud products that simplify financial planning and payments, from concept to launch.{' '}
-            <span className="text-ink/70">6+ years across product and finance, including automating core workflows at PwC and Citco.</span>
+          <p className="mt-4 max-w-[38em] text-[20px] font-medium leading-snug text-ledger sm:text-[22px]">
+            Building AI-powered products and cloud-based SaaS platforms that simplify B2B and B2C financial planning and payments.{' '}
+            <span className="text-ink/70">An accountant’s eye for revenue, a founder’s speed to prototype in hours, and a designer’s obsession with customers.</span>
           </p>
-          <div className="mt-8 flex flex-wrap gap-3">
+          <p className="mt-3 text-[13.5px] text-muted sm:text-[14px]">
+            <span className="block whitespace-nowrap sm:inline">Ex-PwC · Ex-Citco (PE &amp; Real Estate Funds)</span>
+            <span className="hidden sm:inline"> · </span>
+            <span className="block whitespace-nowrap sm:inline">CFA Level I · CSPO · 6+ Years in Product &amp; Finance</span>
+          </p>
+          <div className="mt-6 flex flex-wrap gap-3">
             <a href="#work" className="inline-flex min-h-12 items-center rounded-full bg-ledger px-5 text-[15px] font-medium text-night transition hover:brightness-110">See the work</a>
             <LinkedInButton tone="line" />
           </div>
         </div>
 
-        <div className="rounded-[10px] border border-rule bg-sheet/80 p-6 sm:p-8 lg:col-span-5">
-          <p className="text-[14px] text-muted">Results, with who gets the credit</p>
-          <ul className="mt-5 grid grid-cols-2 gap-px overflow-hidden rounded-[6px] bg-rule">
+        <div className="rounded-[10px] border border-rule bg-sheet/80 p-5 sm:p-6 lg:col-span-4">
+          <p className="text-[13px] text-muted">Results, with who gets the credit</p>
+          <ul className="mt-4 grid grid-cols-2 gap-px overflow-hidden rounded-[6px] bg-rule">
             {proof.map((x) => {
               const body = (
                 <>
-                  <p className="tnum display text-[34px] font-semibold leading-none text-ink sm:text-[42px]">{x.figure}</p>
-                  <p className="mt-3 text-[14px] leading-snug text-ink/75">{x.label}</p>
-                  <p className="mt-3 text-[12.5px] text-ledger">{creditLabel[x.credit]}</p>
+                  <p className="tnum display text-[30px] font-semibold leading-none text-ink sm:text-[34px]">{x.figure}</p>
+                  <p className="mt-2.5 text-[13px] leading-snug text-ink/75">{x.label}</p>
+                  <p className="mt-2.5 text-[12px] text-ledger">{creditLabel[x.credit]}</p>
                 </>
               );
               return (
                 <li key={x.figure} className="bg-sheet">
                   {x.slug ? (
-                    <a href={`#work-${x.slug}`} className="block h-full p-4 transition-colors hover:bg-tile sm:p-5">{body}</a>
+                    <a href={`#work-${x.slug}`} className="block h-full p-4 transition-colors hover:bg-tile">{body}</a>
                   ) : (
-                    <div className="h-full p-4 sm:p-5">{body}</div>
+                    <div className="h-full p-4">{body}</div>
                   )}
                 </li>
               );
