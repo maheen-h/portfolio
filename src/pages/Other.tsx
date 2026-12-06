@@ -18,7 +18,7 @@ function PageHeader({ title, children, wide }: { title: string; children?: React
 
 
 const highlights = [
-  'Financial planning: costs, savings and funding gaps for each route',
+  'Career planning: routes ranked by career fit, cost and funding gaps',
   'Personalized to each household’s finances, family and priorities',
   'Rankings that recalculate as inputs change, with the reasons shown',
   'A step-by-step roadmap and a downloadable report',
@@ -72,7 +72,7 @@ export function About() {
   return (
     <Page>
       <PageHeader title="About" wide>
-        <p>I turn complex money workflows into effortless products: AI-powered products and cloud-based SaaS platforms that simplify B2B and B2C financial planning and payments.</p><p className="mt-4">Six years across product and finance gave me three habits, each from a different chapter.</p>
+        <p>I turn complex learning and career journeys into effortless products: AI-powered edtech and HR products, and B2B SaaS platforms, that make learning, certification and career growth simpler.</p><p className="mt-4">Six years across product and finance gave me three habits, each from a different chapter.</p>
       </PageHeader>
       <ul className="grid gap-4 md:grid-cols-3" aria-label="How I work">
         {traits.map((t) => (
@@ -135,7 +135,7 @@ export function Contact() {
   return (
     <Page>
       <PageHeader title="Contact">
-        <p>The best way to reach me is on LinkedIn. I’m open to product manager roles on AI, SaaS and cloud products, especially in financial planning, payments and FinTech.</p>
+        <p>The best way to reach me is on LinkedIn. I’m open to product manager roles on AI, SaaS and cloud products, especially in edtech, HR tech and career growth.</p>
       </PageHeader>
       <ButtonLink href={site.linkedin} external>Message me on LinkedIn</ButtonLink>
       <p className="mt-4 text-[14px] text-muted">linkedin.com/in/mhassan05</p>

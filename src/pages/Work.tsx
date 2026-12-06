@@ -53,7 +53,7 @@ export default function Work() {
         <div className="lg:col-span-7">
           <h1 tabIndex={-1} className="display text-[46px] font-semibold leading-[1] outline-none sm:text-[64px]">Work</h1>
           <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-ink/80 sm:text-[18px]">
-            Seven case studies. Three featured ones cover financial planning, payments and fund operations; four more show AI evaluation, a SaaS and ERP platform, an AI prototype and my first product.
+            Seven case studies. Three featured ones cover AI career planning, AI in education and certification; four more show student finances, B2B payments, a SaaS and ERP platform, and fund accounting automation.
           </p>
         </div>
         <div className="lg:col-span-5 lg:justify-self-end">

@@ -6,10 +6,10 @@ import { creditLabel, type Credit } from '../content/types';
 import { featuredDemo } from '../content/lab';
 
 const proof: { figure: string; label: string; slug?: string; credit: Credit }[] = [
-  { figure: '16 wks', label: 'To an internal MVP of an AI financial planning platform', slug: 'global-pathways-ai', credit: 'led' },
-  { figure: '40+', label: 'Courses now using the AI platform I piloted', slug: 'ggu-edvisor-ai', credit: 'contributed' },
-  { figure: '60%', label: 'Less processing time after I automated fund accounting', slug: 'citco', credit: 'owned' },
-  { figure: '2', label: 'First-place awards for an AI prototype', slug: 'pmi-career-quest', credit: 'team' },
+  { figure: '16 wks', label: 'To an internal MVP of an AI career and financial planning platform', slug: 'global-pathways-ai', credit: 'led' },
+  { figure: '40+', label: 'Courses now using the AI teaching platform I piloted', slug: 'ggu-edvisor-ai', credit: 'contributed' },
+  { figure: '2', label: 'First-place awards for an AI-guided path to PMP certification', slug: 'pmi-career-quest', credit: 'team' },
+  { figure: '10+', label: 'People I hired and led on a distributed product team', slug: 'global-pathways-ai', credit: 'led' },
 ];
 
 type Proof = { slug?: string; label?: string; href?: string; text: string };
@@ -22,7 +22,7 @@ const groups: { name: string; line: string; result: string; items: Capability[] 
     items: [
       { name: 'AI/ML and LLM-powered products', proof: [{ slug: 'global-pathways-ai', text: 'an AI matching engine that ranks pathways by financial ROI and fit, built on LLMs, APIs and RAG' }] },
       { name: 'AI evaluation', proof: [{ slug: 'global-pathways-ai', text: 'built synthetic personas and evaluation datasets, and oversaw model training and evals' }, { slug: 'ggu-edvisor-ai', text: 'evaluated where an AI teaching platform could be trusted' }] },
-      { name: 'SaaS and cloud-based platforms', proof: [{ slug: 'jetsweat', text: 'designed a B2B operations and ERP platform across web, iOS and Android' }, { label: 'Citco', text: 'worked in AWS-based financial platforms' }] },
+      { name: 'SaaS and cloud-based platforms', proof: [{ slug: 'pmi-career-quest', text: 'product owner on a B2B AI SaaS for HR tech and education' }, { slug: 'jetsweat', text: 'designed a B2B operations and ERP platform across web, iOS and Android' }, { label: 'Citco', text: 'worked in AWS-based financial platforms' }] },
       { name: 'API integrations and technical workflows', proof: [{ slug: 'global-pathways-ai', text: 'led the integration of generative AI tools, APIs and LLM interfaces' }] },
       { name: 'Rapid AI prototyping', proof: [{ href: '#lab-global-pathways', label: 'Product Lab', text: 'a relocation cost and funding-gap prototype, built in Lovable' }, { slug: 'pmi-career-quest', text: 'product owner on a working multi-agent build' }] },
       { name: 'Engineering collaboration and trade-offs', proof: [{ slug: 'global-pathways-ai', text: 'resolved architecture bottlenecks and traded customization for accuracy' }] },
@@ -41,8 +41,19 @@ const groups: { name: string; line: string; result: string; items: Capability[] 
     ],
   },
   {
-    name: 'Financial planning and payments',
-    line: 'Products that help people and businesses plan, pay and account for money.',
+    name: 'Edtech and career growth',
+    line: 'AI products and SaaS that help people learn, get certified and plan their next career move.',
+    result: 'Two first-place awards for an AI-guided path to PMP certification.',
+    items: [
+      { name: 'AI in teaching and learning', proof: [{ slug: 'ggu-edvisor-ai', text: 'led the initial pilot of an AI teaching platform with seven faculty' }] },
+      { name: 'Certification and learning journeys', proof: [{ slug: 'pmi-career-quest', text: 'an AI SaaS path to PMP certification, with AI study plans and gamified milestones' }] },
+      { name: 'Career and education planning', proof: [{ slug: 'global-pathways-ai', text: 'an AI platform that ranks career and education pathways by fit and cost' }, { slug: 'cub-financial', text: 'a score for what a degree means for a student’s finances' }] },
+      { name: 'Learner and faculty research', proof: [{ slug: 'ggu-edvisor-ai', text: 'faculty research across APAC and the Americas' }, { slug: 'cub-financial', text: 'student surveys and interviews' }] },
+    ],
+  },
+  {
+    name: 'The finance edge',
+    line: 'Six years in product and finance: I know where revenue comes from and where it leaks.',
     result: 'Processing time cut by 60% through automation at Citco.',
     items: [
       { name: 'Financial planning and feasibility', proof: [{ slug: 'global-pathways-ai', text: 'financial planning, loan planning and education-funding workflows' }, { slug: 'cub-financial', text: 'a score for how well a degree fits a student’s finances' }] },
@@ -54,9 +65,9 @@ const groups: { name: string; line: string; result: string; items: Capability[] 
 ];
 
 const featured = [
-  { slug: 'global-pathways-ai', pillar: 'AI financial planning' },
-  { slug: 'bm-distributor', pillar: 'Payments and checkout' },
-  { slug: 'citco', pillar: 'Fund operations and automation' },
+  { slug: 'global-pathways-ai', pillar: 'AI career planning' },
+  { slug: 'ggu-edvisor-ai', pillar: 'AI in education' },
+  { slug: 'pmi-career-quest', pillar: 'AI SaaS for certification' },
 ];
 
 export default function Home() {
@@ -68,10 +79,10 @@ export default function Home() {
         <div className="flex flex-col justify-center lg:col-span-8">
           <p className="text-[15px] text-muted">Maheen Hassan — AI PM + Founding PM</p>
           <h1 id="hero-title" tabIndex={-1} className="display mt-3 text-[42px] font-semibold leading-[1.02] outline-none sm:text-[58px] lg:text-[64px]">
-            Turning complex money workflows into <em className="font-serif font-normal italic tracking-[-0.02em] text-ink/95">effortless products.</em>
+            Turning complex learning and career journeys into <em className="font-serif font-normal italic tracking-[-0.02em] text-ink/95">effortless products.</em>
           </h1>
           <p className="mt-4 max-w-[38em] text-[20px] font-medium leading-snug text-ledger sm:text-[22px]">
-            Building AI-powered products and cloud-based SaaS platforms that simplify B2B and B2C financial planning and payments.{' '}
+            Building AI-powered edtech and HR products, and B2B SaaS platforms, that make learning, certification and career growth simpler.{' '}
             <span className="text-ink/70">An accountant’s eye for revenue, a founder’s speed to prototype in hours, and a designer’s obsession with customers.</span>
           </p>
           <p className="mt-3 text-[13.5px] text-muted sm:text-[14px]">
@@ -112,7 +123,7 @@ export default function Home() {
 
       {/* Product Lab: the working prototype first */}
       <section className="border-t border-rule pt-12 sm:pt-14" aria-labelledby="lab-heading">
-        <SectionHeading id="lab-heading" title="Try it: a working prototype" intro="Change a household’s savings, priorities or timing and watch the routes, costs and funding gaps recalculate.">
+        <SectionHeading id="lab-heading" title="Try it: a working prototype" intro="Build a career profile, compare routes abroad by career fit and cost, and watch the rankings recalculate as priorities change.">
           <a href="#lab" className="inline-flex min-h-11 items-center rounded-full border border-ink/20 px-4 text-[14px] font-medium hover:border-ink/60">Open the Lab</a>
         </SectionHeading>
         <a href={featuredDemo.href} className="grid gap-4 rounded-[10px] border border-ledger/40 bg-tile p-6 transition-colors hover:border-ledger md:grid-cols-[1fr_1.2fr] md:gap-10 sm:p-8">
@@ -129,7 +140,7 @@ export default function Home() {
 
       {/* Three featured case studies, one per part of the positioning */}
       <section className="mt-20 border-t border-rule pt-12 sm:pt-14" aria-labelledby="work-heading">
-        <SectionHeading id="work-heading" title="Selected work" intro="Planning, payments and fund operations: three stories, each with the problem, the decision and the result.">
+        <SectionHeading id="work-heading" title="Selected work" intro="Career planning, AI in the classroom and certification: three stories, each with the problem, the decision and the result.">
           <a href="#work" className="inline-flex min-h-11 items-center rounded-full border border-ink/20 px-4 text-[14px] font-medium hover:border-ink/60">See all seven projects</a>
         </SectionHeading>
         <ul className="grid gap-x-8 gap-y-12 md:grid-cols-3 lg:gap-x-10">
@@ -148,7 +159,7 @@ export default function Home() {
       {/* Capabilities, each shown through real projects */}
       <section className="mt-20 border-t border-rule pt-12 sm:pt-14" aria-labelledby="capabilities">
         <SectionHeading id="capabilities" title="What I bring to a product team" intro="Each links to the project that proves it." />
-        <div className="grid gap-5 lg:grid-cols-3">
+        <div className="grid gap-5 md:grid-cols-2">
           {groups.map((g) => (
             <article key={g.name} className="flex flex-col rounded-[10px] border border-rule bg-sheet p-6">
               <h3 className="display text-[21px] font-semibold leading-snug tracking-[-0.02em]">{g.name}</h3>

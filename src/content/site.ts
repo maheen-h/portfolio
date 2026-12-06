@@ -1,6 +1,6 @@
 export const site = {
   name: 'Maheen Hassan',
-  headline: 'Building AI-powered products and cloud-based SaaS platforms that simplify B2B and B2C financial planning and payments.',
+  headline: 'Building AI-powered edtech and HR products, and B2B SaaS platforms, that make learning, certification and career growth simpler.',
   linkedin: 'https://www.linkedin.com/in/mhassan05/',
   linkedinLabel: 'linkedin.com/in/mhassan05',
 };

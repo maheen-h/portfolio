@@ -52,9 +52,10 @@ export interface CardSummary {
   relevance: string;
 }
 
-export type Domain = 'ai' | 'fin' | 'saas' | 'erp';
+export type Domain = 'ai' | 'edu' | 'fin' | 'saas' | 'erp';
 export const domainLabel: Record<Domain, string> = {
   ai: 'AI and LLM products',
+  edu: 'Edtech and HR',
   fin: 'FinTech and commerce',
   saas: 'SaaS platforms',
   erp: 'ERP and operations',

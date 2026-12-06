@@ -17,8 +17,8 @@ const all: CaseStudy[] = [
     year: 2026,
     tier: 'major',
     pillars: ['judgment', 'technical', 'impact'],
-    domains: ['ai', 'fin'],
-    short: '0-to-1 AI financial planning platform in 16 weeks',
+    domains: ['ai', 'edu', 'fin'],
+    short: '0-to-1 AI career and financial planning platform in 16 weeks',
     proves: 'Zero-to-one AI delivery for financial decisions, with a team built from scratch and an architecture call made on accuracy.',
     summary:
       'A B2B and B2C platform that helps students and early-career professionals choose a path, see what it will cost and plan how to pay for it. I hired and led a distributed team of 10+ and delivered an internal MVP in 16 weeks.',
@@ -82,9 +82,9 @@ const all: CaseStudy[] = [
     role: 'AI Product Manager',
     period: 'September to December 2025',
     year: 2025,
-    tier: 'supporting',
+    tier: 'major',
     pillars: ['judgment', 'impact'],
-    domains: ['ai'],
+    domains: ['ai', 'edu'],
     short: 'An AI pilot for a university under revenue pressure',
     proves: 'Honest AI evaluation for an organization under financial pressure, turned into a recommendation executives acted on.',
     summary:
@@ -166,7 +166,7 @@ const all: CaseStudy[] = [
     role: 'Digital Product Manager',
     period: 'June 2022 to April 2024',
     year: 2024,
-    tier: 'major',
+    tier: 'supporting',
     pillars: ['judgment', 'impact'],
     domains: ['fin'],
     short: 'B2B ordering and Stripe checkout for 200+ SKUs',
@@ -216,14 +216,14 @@ const all: CaseStudy[] = [
   {
     slug: 'pmi-career-quest',
     org: 'PMI San Francisco Bay Area Chapter',
-    title: 'An AI SaaS concept that turns certification into a journey people finish',
+    title: 'An AI-guided path to PMP certification that won 2 first-place awards',
     role: 'Product Owner',
     period: '2025, Next Generation Leaders Program',
     year: 2025,
-    tier: 'supporting',
+    tier: 'major',
     pillars: ['judgment', 'technical'],
-    domains: ['ai', 'saas'],
-    short: 'AI SaaS: a path to certification people finish',
+    domains: ['ai', 'edu', 'saas'],
+    short: 'An AI-guided path to PMP certification, 2 first-place awards',
     proves: 'A vague engagement problem turned into a staged journey, shipped as a working multi-agent build.',
     summary:
       'In a 3 to 4 month competitive program, my team revamped Career Quest, the chapter’s existing career program, into an AI-powered, gamified path to PMP certification. We won both of the team’s first-place awards.',
@@ -357,7 +357,7 @@ const all: CaseStudy[] = [
     role: 'Fund Accountant, Private Equity and Real Estate Funds',
     period: 'October 2018 to July 2020',
     year: 2020,
-    tier: 'major',
+    tier: 'supporting',
     pillars: ['impact', 'technical'],
     domains: ['fin'],
     short: 'Cutting a week-long fund reporting cycle by 60%',
@@ -428,7 +428,7 @@ const all: CaseStudy[] = [
     year: 2016,
     tier: 'supporting',
     pillars: ['judgment'],
-    domains: ['fin'],
+    domains: ['edu', 'fin'],
     short: 'A score for what a degree means for a student’s finances',
     proves: 'An early instinct for financial recommendations people can understand.',
     summary:
@@ -471,7 +471,7 @@ const all: CaseStudy[] = [
 ];
 
 /** Featured first (planning, payments, fund operations), then the rest. */
-const order = ['global-pathways-ai', 'bm-distributor', 'citco', 'ggu-edvisor-ai', 'jetsweat', 'pmi-career-quest', 'cub-financial'];
+const order = ['global-pathways-ai','ggu-edvisor-ai','pmi-career-quest','cub-financial','bm-distributor','jetsweat','citco'];
 export const projects: CaseStudy[] = order.map((slug) => all.find((p) => p.slug === slug)!);
 
 export const getProject = (slug: string) => projects.find((p) => p.slug === slug);
