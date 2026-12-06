@@ -82,7 +82,7 @@ export default function Home() {
             Turning complex learning and career journeys into <em className="font-serif font-normal italic tracking-[-0.02em] text-ink/95">effortless products.</em>
           </h1>
           <p className="mt-4 max-w-[38em] text-[20px] font-medium leading-snug text-ledger sm:text-[22px]">
-            Building AI-powered edtech and HR products, and B2B SaaS platforms, that make learning, certification and career growth simpler.{' '}
+            Building AI-powered edtech and HR products, and B2B and B2C SaaS platforms, that make learning, certification and career growth simpler.{' '}
             <span className="text-ink/70">A founder’s speed to prototype in hours, a designer’s obsession with learners and admins, and an accountant’s eye for revenue.</span>
           </p>
           <p className="mt-3 text-[13.5px] text-muted sm:text-[14px]">

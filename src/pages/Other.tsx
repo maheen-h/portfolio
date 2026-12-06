@@ -94,7 +94,7 @@ export function About() {
   return (
     <Page>
       <PageHeader title="About" wide>
-        <p>I turn complex learning and career journeys into effortless products: AI-powered edtech and HR products, and B2B SaaS platforms, that make learning, certification and career growth simpler.</p><p className="mt-4">Six years across product and finance gave me three habits, each from a different chapter.</p>
+        <p>I turn complex learning and career journeys into effortless products: AI-powered edtech and HR products, and B2B and B2C SaaS platforms, that make learning, certification and career growth simpler.</p><p className="mt-4">Six years across product and finance gave me three habits, each from a different chapter.</p>
       </PageHeader>
       <ul className="grid gap-4 md:grid-cols-3" aria-label="How I work">
         {traits.map((t) => (

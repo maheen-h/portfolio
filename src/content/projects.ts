@@ -17,7 +17,7 @@ const all: CaseStudy[] = [
     year: 2026,
     tier: 'major',
     pillars: ['judgment', 'technical', 'impact'],
-    domains: ['ai', 'edu', 'fin'],
+    domains: ['ai', 'edu', 'saas', 'fin'],
     short: '0-to-1 AI career and financial planning platform in 16 weeks',
     proves: 'Zero-to-one AI delivery for financial decisions, with a team built from scratch and an architecture call made on accuracy.',
     summary:

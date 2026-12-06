@@ -95,7 +95,7 @@ if (siteUrl) {
       `<meta property="og:image" content="${siteUrl}/og-image.png" />`,
       `<meta property="og:image:width" content="1200" />`,
       `<meta property="og:image:height" content="630" />`,
-      `<meta property="og:image:alt" content="Maheen Hassan, product manager: Building AI-powered edtech and HR products, and B2B SaaS platforms, that make learning, certification and career growth simpler." />`,
+      `<meta property="og:image:alt" content="Maheen Hassan, product manager: Building AI-powered edtech and HR products, and B2B and B2C SaaS platforms, that make learning, certification and career growth simpler." />`,
       `<meta name="twitter:image" content="${siteUrl}/og-image.png" />`,
     ].join('\n    ')
   );
