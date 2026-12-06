@@ -123,7 +123,7 @@ export default function Home() {
 
       {/* Product Lab: the working prototype first */}
       <section className="border-t border-rule pt-12 sm:pt-14" aria-labelledby="lab-heading">
-        <SectionHeading id="lab-heading" title="Try it: a working prototype" intro="Build a career profile, compare routes abroad by career fit and cost, and watch the rankings recalculate as priorities change.">
+        <SectionHeading id="lab-heading" title="Try it: two working builds" intro="A career-planning prototype you can click through, and a learning-platform integration with an AI agent on top.">
           <a href="#lab" className="inline-flex min-h-11 items-center rounded-full border border-ink/20 px-4 text-[14px] font-medium hover:border-ink/60">Open the Lab</a>
         </SectionHeading>
         <a href={featuredDemo.href} className="grid gap-4 rounded-[10px] border border-ledger/40 bg-tile p-6 transition-colors hover:border-ledger md:grid-cols-[1fr_1.2fr] md:gap-10 sm:p-8">
@@ -134,6 +134,16 @@ export default function Home() {
           <div>
             <p className="text-[15px] leading-relaxed text-ink/80">{featuredDemo.description}</p>
             <p className="mt-4 text-[14px] font-medium text-ledger">Open the prototype</p>
+          </div>
+        </a>
+        <a href="#lab-integration" className="mt-4 grid gap-4 rounded-[10px] border border-ledger/40 bg-tile p-6 transition-colors hover:border-ledger md:grid-cols-[1fr_1.2fr] md:gap-10 sm:p-8">
+          <div>
+            <p className="inline-block rounded-full bg-ledger px-3 py-1 text-[13px] font-medium text-night">Integration and AI agent</p>
+            <h3 className="display mt-3 text-[24px] font-semibold leading-tight tracking-[-0.02em]">Rolling out a certification path for new hires</h3>
+          </div>
+          <div>
+            <p className="text-[15px] leading-relaxed text-ink/80">New project managers are pulled from the HR system, enrolled in a PMP path and tracked with xAPI, all tested in Postman. Then an AI agent runs the same flow through MCP from one plain-English request.</p>
+            <p className="mt-4 text-[14px] font-medium text-ledger">Read the build</p>
           </div>
         </a>
       </section>
