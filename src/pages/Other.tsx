@@ -84,9 +84,9 @@ export function Lab() {
 /* ---------- About ---------- */
 
 const traits = [
-  { title: 'An accountant’s eye for revenue', where: 'PwC and Citco', text: 'Fund accounting for $2B+ in private equity and real estate funds, from capital calls to NAV reporting. I automated fund accounting on an AWS-based system and cut processing time by 60%. I know how money moves through a business, and where it leaks.' },
   { title: 'A founder’s speed to prototype', where: 'Global Pathways AI and the Product Lab', text: 'Hired and led a team of 10+ to an internal MVP in 16 weeks. Prototyped a relocation cost and funding-gap planner in Lovable in about an hour, so engineering could react to something real.' },
   { title: 'A designer’s obsession with customers', where: 'Jetsweat, B&M Distributor and Golden Gate University', text: 'UX and UI across web, iOS and Android. Customer interviews, usability tests and drop-off analysis before roadmaps. Research with faculty across APAC and the Americas before an AI recommendation.' },
+  { title: 'An accountant’s eye for revenue', where: 'PwC and Citco', text: 'Fund accounting for $2B+ in private equity and real estate funds, from capital calls to NAV reporting. I automated fund accounting on an AWS-based system and cut processing time by 60%. I know how money moves through a business, and where it leaks.' },
 ];
 
 

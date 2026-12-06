@@ -83,12 +83,14 @@ export default function Home() {
           </h1>
           <p className="mt-4 max-w-[38em] text-[20px] font-medium leading-snug text-ledger sm:text-[22px]">
             Building AI-powered edtech and HR products, and B2B SaaS platforms, that make learning, certification and career growth simpler.{' '}
-            <span className="text-ink/70">An accountant’s eye for revenue, a founder’s speed to prototype in hours, and a designer’s obsession with customers.</span>
+            <span className="text-ink/70">A founder’s speed to prototype in hours, a designer’s obsession with learners and admins, and an accountant’s eye for revenue.</span>
           </p>
           <p className="mt-3 text-[13.5px] text-muted sm:text-[14px]">
-            <span className="block whitespace-nowrap sm:inline">Ex-PwC · Ex-Citco (PE &amp; Real Estate Funds)</span>
+            <span className="block whitespace-nowrap sm:inline">CSPO · MS IT Management</span>
             <span className="hidden sm:inline"> · </span>
-            <span className="block whitespace-nowrap sm:inline">CFA Level I · CSPO · 6+ Years in Product &amp; Finance</span>
+            <span className="block whitespace-nowrap sm:inline">6+ Years in Product &amp; Finance</span>
+            <span className="hidden sm:inline"> · </span>
+            <span className="block whitespace-nowrap sm:inline">Ex-PwC · Ex-Citco · CFA Level I</span>
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <a href="#work" className="inline-flex min-h-12 items-center rounded-full bg-ledger px-5 text-[15px] font-medium text-night transition hover:brightness-110">See the work</a>
