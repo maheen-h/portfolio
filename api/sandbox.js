@@ -42,8 +42,25 @@ export default function handler(req, res) {
 
   if (path === '/oauth/token') {
     if (req.method !== 'POST') return send(res, 405, { error: 'Use POST for /oauth/token' });
-    const b = body || {};
-    if (b.client_id !== CLIENT_ID || b.client_secret !== CLIENT_SECRET) return send(res, 401, { error: 'invalid_client', hint: `Use client_id "${CLIENT_ID}" and client_secret "${CLIENT_SECRET}".` });
+    const b = body && typeof body === 'object' ? body : {};
+    const id = String(b.client_id ?? '').trim();
+    const secret = String(b.client_secret ?? '').trim();
+    if (id !== CLIENT_ID || secret !== CLIENT_SECRET) {
+      const ct = req.headers['content-type'] || '(none)';
+      return send(res, 401, {
+        error: 'invalid_client',
+        hint: `Use client_id "${CLIENT_ID}" and client_secret "${CLIENT_SECRET}" in the Body (raw → JSON).`,
+        what_the_api_received: {
+          content_type: ct,
+          body_fields: Object.keys(b),
+          client_id: b.client_id ?? '(missing)',
+          client_secret: b.client_secret === undefined ? '(missing)' : '(sent, but does not match)',
+        },
+        likely_fix: !body ? 'No body arrived. Open the Body tab, choose raw, then JSON, and paste the three lines.'
+          : ct.includes('json') ? 'Check the spelling of the values and that the quote marks are straight (") not curly (“ ”).'
+          : 'The body was not sent as JSON. In the Body tab choose raw, then change Text to JSON.',
+      });
+    }
     return send(res, 200, { access_token: TOKEN, token_type: 'Bearer', expires_in: 3600 });
   }
 
