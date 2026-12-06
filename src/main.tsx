@@ -6,6 +6,7 @@ import Home from './pages/Home';
 import Work from './pages/Work';
 import CaseStudy from './pages/CaseStudy';
 import { About, Contact, Lab, NotFound } from './pages/Other';
+import IntegrationLab from './pages/IntegrationLab';
 import GlobalPathwaysLab from './pages/GlobalPathwaysLab';
 
 /* Hash routing with plain names (#work, #work-ggu-edvisor-ai) so the site
@@ -30,6 +31,7 @@ function resolve(route: string) {
   }
   if (route === 'lab') return { title: 'Product Lab', el: <Lab /> };
   if (route === 'lab-global-pathways' || route.startsWith('lab-global-pathways/') || route.startsWith('lab-global-pathways?')) return { title: 'Global Pathways AI prototype', el: <GlobalPathwaysLab /> };
+  if (route === 'lab-integration') return { title: 'Certification rollout: integration and AI agent', el: <IntegrationLab /> };
   if (route === 'about') return { title: 'About', el: <About /> };
   // The Resume page was merged into About; old links still work.
   if (route === 'resume') return { title: 'About', el: <About /> };

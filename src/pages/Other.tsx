@@ -50,11 +50,33 @@ function FeaturedEntry() {
   );
 }
 
+function IntegrationEntry() {
+  return (
+    <a href="#lab-integration" className="mt-6 grid gap-6 rounded-[10px] border border-rule bg-sheet p-6 transition-colors hover:border-ledger/60 sm:p-8 md:grid-cols-[1fr_1.2fr] md:gap-12">
+      <div>
+        <p className="inline-block rounded-full border border-ledger/50 px-3 py-1 text-[13px] font-medium text-ledger">Integration and AI agent</p>
+        <h3 className="display mt-4 text-[1.75rem] font-semibold leading-tight tracking-tight">Rolling out a certification path for new hires</h3>
+        <ul className="mt-6 space-y-2.5 text-[15px] text-ink/85" aria-label="What it shows">
+          {['HR system to learning platform, matched on employee ID', 'Tested end to end in Postman, failure cases included', 'xAPI completions and a progress report with recommendations', 'An AI agent on the same API through MCP'].map((h) => (
+            <li key={h} className="flex gap-3"><span className="mt-[0.6em] h-1.5 w-1.5 shrink-0 rounded-full bg-ledger" aria-hidden="true" />{h}</li>
+          ))}
+        </ul>
+      </div>
+      <div className="text-[15px] leading-relaxed">
+        <p>A practice implementation: new project managers are found in the HR system, enrolled in a PMP certification path, tracked with xAPI and followed up when they stall. Then the same flow runs from one plain-English request to an AI agent.</p>
+        <p className="mt-4 text-muted">Fictional company and data. I designed and tested the integration and set up the agent; the practice API code was written with Claude.</p>
+        <p className="mt-6 text-[15px] font-medium text-ledger">Read the build</p>
+      </div>
+    </a>
+  );
+}
+
 export function Lab() {
   return (
     <Page>
       <PageHeader title="Product Lab" />
       <FeaturedEntry />
+      <IntegrationEntry />
     </Page>
   );
 }
