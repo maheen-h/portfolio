@@ -4,7 +4,7 @@
 // The public address, used for the canonical link, social-sharing image and sitemap.
 // Change PRODUCTION_URL when the site moves (for example to a custom domain),
 // or override it with a SITE_URL environment variable.
-const PRODUCTION_URL = 'https://maheen-h.vercel.app';
+const PRODUCTION_URL = 'https://maheenhassan.com';
 import * as esbuild from 'esbuild';
 import { compile } from 'tailwindcss';
 import { createRequire } from 'node:module';
