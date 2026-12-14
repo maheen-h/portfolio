@@ -54,8 +54,13 @@ export function TypePlate({ org, ratio = 4 / 3 }: { org: string; ratio?: number 
   );
 }
 
+/** One button size for the whole site. */
+export const BTN = 'inline-flex min-h-12 items-center justify-center rounded-full px-5 text-[15px] font-medium transition-colors';
+export const BTN_SOLID = `${BTN} bg-ledger text-night hover:brightness-110`;
+export const BTN_LINE = `${BTN} border border-ink/25 text-ink hover:border-ink/60`;
+
 export function ButtonLink({ href, children, variant = 'solid', external = false }: { href: string; children: ReactNode; variant?: 'solid' | 'quiet'; external?: boolean }) {
-  const base = 'inline-flex items-center rounded-md px-4 py-2.5 text-[15px] font-medium transition-colors';
+  const base = BTN;
   const style = variant === 'solid' ? 'bg-ledger text-night hover:brightness-110' : 'border border-ink/25 text-ink hover:border-ink/60';
   return (
     <a href={href} className={`${base} ${style}`} {...(external ? { target: '_blank', rel: 'noreferrer' } : {})}>

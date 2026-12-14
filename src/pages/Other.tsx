@@ -30,7 +30,7 @@ function FeaturedEntry() {
   return (
     <div className="grid gap-6 rounded-[10px] border border-ledger/40 bg-tile p-6 sm:p-8 md:grid-cols-[1fr_1.2fr] md:gap-12">
       <div>
-        <p className="inline-block rounded-full bg-ledger px-3 py-1 text-[13px] font-medium text-night">{d.label}</p>
+        <p className="text-[14px] font-medium text-ledger">{d.label}</p>
         <h3 className="display mt-4 text-[1.75rem] font-semibold leading-tight tracking-tight">{d.name}</h3>
         <ul className="mt-6 space-y-2.5 text-[15px] text-ink/85" aria-label="What it shows">
           {highlights.map((h) => (
@@ -54,7 +54,7 @@ function IntegrationEntry() {
   return (
     <div className="mt-6 grid gap-6 rounded-[10px] border border-rule bg-sheet p-6 sm:p-8 md:grid-cols-[1fr_1.2fr] md:gap-12">
       <div>
-        <p className="inline-block rounded-full bg-ledger px-3 py-1 text-[13px] font-medium text-night">Integration and AI agent</p>
+        <p className="text-[14px] font-medium text-ledger">Integration and AI agent</p>
         <h3 className="display mt-4 text-[1.75rem] font-semibold leading-tight tracking-tight">Rolling out a certification path for new hires</h3>
         <ul className="mt-6 space-y-2.5 text-[15px] text-ink/85" aria-label="What it shows">
           {['HR system to learning platform, matched on employee ID', 'Tested end to end in Postman, failure cases included', 'xAPI completions and a progress report with recommendations', 'An AI agent on the same API through MCP'].map((h) => (
@@ -84,17 +84,23 @@ export function Lab() {
 /* ---------- About ---------- */
 
 const traits = [
-  { title: 'A founder’s speed to prototype', where: 'Global Pathways AI and the Product Lab', text: 'Hired and led a team of 10+ to an internal MVP in 16 weeks. Prototyped a relocation cost and funding-gap planner in Lovable in about an hour, so engineering could react to something real.' },
+  { title: 'A founder’s speed to prototype', where: 'Global Pathways AI', text: 'Hired and led a team of 10+ to an internal MVP in 16 weeks. Prototyped a relocation cost and funding-gap planner in Lovable in about an hour, so engineering could react to something real.' },
   { title: 'A designer’s obsession with customers', where: 'Jetsweat, B&M Distributor and Golden Gate University', text: 'UX and UI across web, iOS and Android. Customer interviews, usability tests and drop-off analysis before roadmaps. Research with faculty across APAC and the Americas before an AI recommendation.' },
   { title: 'An accountant’s eye for revenue', where: 'PwC and Citco', text: 'Fund accounting for $2B+ in private equity and real estate funds, from capital calls to NAV reporting. I automated fund accounting on an AWS-based system and cut processing time by 60%. I know how money moves through a business, and where it leaks.' },
 ];
 
 
+const skills: [string, string][] = [
+  ['Product and solutions', 'Product discovery, user research, requirements and PRDs, roadmapping and prioritization, UAT and rollout, customer onboarding, usability and A/B testing, funnel analysis, KPIs and OKRs, Agile and Scrum'],
+  ['Technology and tools', 'REST APIs, LLMs and RAG, AI evals, Jira, Confluence, Figma, Lovable, Excel'],
+  ['Finance and payments', 'Stripe payments and checkout, PE and real estate fund accounting, NAV, treasury, IFRS and GAAP'],
+];
+
 export function About() {
   return (
     <Page>
       <PageHeader title="About" wide>
-        <p>I turn complex learning and career journeys into effortless products: AI-powered edtech and HR products, and B2B and B2C SaaS platforms, that make learning, certification and career growth simpler.</p><p className="mt-4">Six years across product and finance gave me three habits, each from a different chapter.</p>
+        <p>I build AI products that turn complex information into clear decisions. I work on B2B SaaS, hands-on from customer discovery to requirements, delivery and rollout.</p><p className="mt-4">Three habits shape how I work.</p>
       </PageHeader>
       <ul className="grid gap-4 md:grid-cols-3" aria-label="How I work">
         {traits.map((t) => (
@@ -105,30 +111,16 @@ export function About() {
           </li>
         ))}
       </ul>
-      <section className="mt-16 border-t border-rule pt-10" aria-labelledby="tech-h">
-        <h2 id="tech-h" className="display text-[26px] font-semibold">How I’ve worked with technology</h2>
-        <p className="mt-2 max-w-2xl text-[15px] leading-relaxed text-muted">What I led or used alongside engineering teams, kept separate from what I built myself.</p>
-        <div className="mt-6 grid gap-5 md:grid-cols-2">
-          <div className="rounded-[10px] border border-rule bg-sheet p-6">
-            <h3 className="text-[15px] font-semibold">Led, oversaw or worked with</h3>
-            <ul className="mt-4 space-y-3 text-[15px] leading-relaxed text-ink/85">
-              <li><span className="font-medium text-ink">AI/ML model training and evaluation.</span> Built synthetic personas and evaluation datasets, and oversaw the engineering team’s model training and AI evals at Global Pathways AI.</li>
-              <li><span className="font-medium text-ink">LLMs, RAG and API integrations.</span> The AI matching engine at Global Pathways AI that ranks pathways by financial ROI and fit.</li>
-              <li><span className="font-medium text-ink">LLMs, generative AI tools and APIs.</span> Led their integration into product workflows with engineers at Global Pathways AI.</li>
-              <li><span className="font-medium text-ink">Claude and OpenAI APIs.</span> Product owner on the PMI team’s working multi-agent build.</li>
-              <li><span className="font-medium text-ink">AWS-based financial platforms.</span> Used daily for fund operations at Citco.</li>
-            </ul>
-          </div>
-          <div className="rounded-[10px] border border-rule bg-sheet p-6">
-            <h3 className="text-[15px] font-semibold">Built myself</h3>
-            <ul className="mt-4 space-y-3 text-[15px] leading-relaxed text-ink/85">
-              <li><span className="font-medium text-ink">Fund accounting automation.</span> Automated fund accounting on an AWS-based system at Citco, cutting processing time by 60%.</li>
-              <li><span className="font-medium text-ink">A relocation planning prototype.</span> Built in Lovable to model costs and funding gaps across relocation routes; now in the <a className="link" href="#lab-global-pathways">Product Lab</a>.</li>
-              <li><span className="font-medium text-ink">A brand-voice agent.</span> A Claude skill I wrote and use with Canva through a connector.</li>
-              <li><span className="font-medium text-ink">UX and UI designs.</span> Web, iOS and Android designs for Jetsweat.</li>
-            </ul>
-          </div>
-        </div>
+      <section className="mt-16 border-t border-rule pt-10" aria-labelledby="skills-h">
+        <h2 id="skills-h" className="display text-[26px] font-semibold">Skills</h2>
+        <dl className="mt-6 grid gap-5 md:grid-cols-3">
+          {skills.map(([k, v]) => (
+            <div key={k} className="rounded-[10px] border border-rule bg-sheet p-6">
+              <dt className="text-[15px] font-semibold">{k}</dt>
+              <dd className="mt-3 text-[15px] leading-relaxed text-ink/85">{v}</dd>
+            </div>
+          ))}
+        </dl>
       </section>
 
       <section className="mt-16 grid gap-10 border-t border-rule pt-10 md:grid-cols-[3fr_2fr]" aria-label="Education and credentials">
@@ -156,8 +148,8 @@ export function About() {
 export function Contact() {
   return (
     <Page>
-      <PageHeader title="Contact">
-        <p>The best way to reach me is on LinkedIn. I’m open to product manager roles on AI, SaaS and cloud products, especially in edtech, HR tech and career growth.</p>
+      <PageHeader title="Connect">
+        <p>The best way to reach me is on LinkedIn. I’m open to product manager roles on B2B SaaS and AI products.</p>
       </PageHeader>
       <ButtonLink href={site.linkedin} external>Message me on LinkedIn</ButtonLink>
       <p className="mt-4 text-[14px] text-muted">linkedin.com/in/mhassan05</p>

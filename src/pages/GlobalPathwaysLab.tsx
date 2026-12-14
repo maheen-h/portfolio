@@ -27,7 +27,7 @@ export default function GlobalPathwaysLab() {
     <Page>
       <div className="pb-6 pt-8 sm:pt-10">
         <div className="flex flex-wrap items-center gap-3">
-          <p className="rounded-full bg-ledger px-3 py-1 text-[13px] font-medium text-night">{featuredDemo.label}</p>
+          <p className="text-[14px] font-medium text-ledger">{featuredDemo.label}</p>
           <h1 tabIndex={-1} className="text-[14px] text-muted outline-none">Global Pathways AI, decision intelligence prototype</h1>
         </div>
         <p className="mt-4 max-w-3xl text-[15px] leading-relaxed text-ink/80">{featuredDemo.scope}</p>

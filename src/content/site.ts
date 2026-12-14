@@ -1,6 +1,8 @@
 export const site = {
   name: 'Maheen Hassan',
-  headline: 'Building AI-powered edtech and HR products, and B2B and B2C SaaS platforms, that make learning, certification and career growth simpler.',
+  headline: 'I build AI products that turn complex information into clear decisions.',
+  mission: 'turn complex information into clear decisions.',
+  summary: 'Product manager building B2B SaaS, hands-on from customer discovery to requirements, delivery and rollout, with a finance background that keeps an eye on revenue.',
   linkedin: 'https://www.linkedin.com/in/mhassan05/',
   linkedinLabel: 'linkedin.com/in/mhassan05',
 };
@@ -10,8 +12,7 @@ export const site = {
 export const SHOW_EDITOR_NOTES = false;
 
 export const nav = [
-  { href: '#work', label: 'Work' },
-  { href: '#lab', label: 'Product Lab' },
   { href: '#about', label: 'About' },
-  { href: '#contact', label: 'Contact' },
+  { href: '#work', label: 'Work' },
+  { href: '#connect', label: 'Connect' },
 ];

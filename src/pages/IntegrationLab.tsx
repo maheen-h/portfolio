@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { Page } from '../components/Layout';
+import { BTN_LINE, BTN_SOLID } from '../components/Bits';
 
 const API = 'https://maheenhassan.com/api/sandbox';
 const MCP = 'https://maheenhassan.com/api/mcp';
@@ -100,8 +101,8 @@ export default function IntegrationLab() {
   return (
     <Page>
       <header className="pb-6 pt-14 sm:pt-20">
-        <p><a className="text-[14px] text-muted hover:text-ink" href="#lab">Product Lab</a></p>
-        <p className="mt-4 inline-block rounded-full bg-ledger px-3 py-1 text-[13px] font-medium text-night">Practice build</p>
+        <p><a className="text-[14px] text-muted hover:text-ink" href="#work">Work</a></p>
+        <p className="mt-4 text-[14px] font-medium text-ledger">Practice build</p>
         <h1 tabIndex={-1} className="display mt-4 max-w-[22ch] text-[2.4rem] font-semibold leading-[1.05] tracking-tight outline-none sm:text-[3.25rem]">Rolling out a certification path for new hires</h1>
         <p className="mt-5 max-w-[46rem] text-[18px] leading-relaxed text-ink/85">
           An HR-to-learning-platform integration I scoped, tested end to end in Postman and connected to an AI agent through MCP. New project managers are found in the HR system, enrolled in a PMP certification path, tracked with xAPI, and followed up when they stall.
@@ -110,8 +111,8 @@ export default function IntegrationLab() {
           A fictional company and fictional data, built to show the method, not client work. I designed the flow and rules, ran and tested every call, and set up the agent; the practice API and MCP server code were written with Claude. The API checks every request but does not store anything.
         </p>
         <div className="mt-6 flex flex-wrap gap-3">
-          <a href={API} className="inline-flex min-h-11 items-center rounded-full bg-ledger px-5 text-[15px] font-medium text-night hover:brightness-110">Open the API documentation</a>
-          {POSTMAN_URL && <a href={POSTMAN_URL} className="inline-flex min-h-11 items-center rounded-full border border-ink/25 px-5 text-[15px] font-medium hover:border-ink/60">Open the Postman collection</a>}
+          <a href={API} className={BTN_SOLID}>Open the API documentation</a>
+          {POSTMAN_URL && <a href={POSTMAN_URL} className={BTN_LINE}>Open the Postman collection</a>}
         </div>
       </header>
 

@@ -53,7 +53,7 @@ export default function Work() {
         <div className="lg:col-span-7">
           <h1 tabIndex={-1} className="display text-[46px] font-semibold leading-[1] outline-none sm:text-[64px]">Work</h1>
           <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-ink/80 sm:text-[18px]">
-            Seven case studies. Three featured ones cover AI career planning, AI in education and certification; four more show student finances, B2B payments, a SaaS and ERP platform, and fund accounting automation.
+            Case studies from discovery to rollout, plus two builds you can try.
           </p>
         </div>
         <div className="lg:col-span-5 lg:justify-self-end">
@@ -85,11 +85,39 @@ export default function Work() {
         </section>
       )}
 
+      {filter === 'all' && (
+        <section aria-labelledby="builds-h" className="mt-20 border-t border-rule pt-10 sm:pt-12">
+          <h2 id="builds-h" className="display text-[26px] font-semibold sm:text-[30px]">Builds you can try</h2>
+          <div className="mt-8 grid gap-5 md:grid-cols-2">
+            <a href="#lab-global-pathways" className="rounded-[10px] border border-rule bg-sheet p-6 transition-colors hover:border-ledger/60 sm:p-8">
+              <p className="text-[14px] font-medium text-ledger">Interactive demo</p>
+              <h3 className="display mt-4 text-[22px] font-semibold leading-tight">Global Pathways: route planning people can trust</h3>
+              <p className="mt-3 text-[15px] leading-relaxed text-ink/80">Compare routes abroad by cost, career fit and family needs. Runs live on the homepage.</p>
+              <p className="mt-5 text-[14.5px] font-medium text-ledger">Try the demo</p>
+            </a>
+            <a href="#lab-integration" className="rounded-[10px] border border-rule bg-sheet p-6 transition-colors hover:border-ledger/60 sm:p-8">
+              <p className="text-[14px] font-medium text-ledger">Integration and AI agent</p>
+              <h3 className="display mt-4 text-[22px] font-semibold leading-tight">An HR-to-learning-platform integration with an AI agent</h3>
+              <p className="mt-3 text-[15px] leading-relaxed text-ink/80">Tested end to end in Postman, then connected to Claude through MCP. A practice build with fictional data.</p>
+              <p className="mt-5 text-[14.5px] font-medium text-ledger">Read the build</p>
+            </a>
+          </div>
+        </section>
+      )}
+
       {supporting.length > 0 && (
         <section aria-labelledby="more-h" className="mt-20 border-t border-rule pt-10 sm:pt-12">
           <h2 id="more-h" className="display text-[26px] font-semibold sm:text-[30px]">More case studies</h2>
-          <ul className="mt-8 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-4">
-            {supporting.map((p) => <WorkCard key={p.slug} p={p} />)}
+          <ul className="mt-6 divide-y divide-rule border-y border-rule">
+            {supporting.map((p) => (
+              <li key={p.slug}>
+                <a href={`#work-${p.slug}`} className="group grid gap-1 py-5 sm:grid-cols-[12rem_1fr_auto] sm:items-baseline sm:gap-6">
+                  <span className="text-[14px] text-muted">{p.org}</span>
+                  <span className="text-[17px] font-medium leading-snug group-hover:underline group-hover:decoration-1 group-hover:underline-offset-4">{p.title}</span>
+                  <span className="tnum text-[14px] text-muted">{p.year}</span>
+                </a>
+              </li>
+            ))}
           </ul>
         </section>
       )}
