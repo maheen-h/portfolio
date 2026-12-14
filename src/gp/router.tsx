@@ -80,6 +80,9 @@ let host: HTMLElement | null = null;
 export const setAppHost = (el: HTMLElement | null) => { host = el; };
 export function scrollToAppTop() {
   if (!host) return;
+  // Inside the homepage's demo window, scroll the window, not the page.
+  const frame = host.closest<HTMLElement>("[data-gp-scroll]");
+  if (frame) { frame.scrollTop = 0; return; }
   const top = host.getBoundingClientRect().top + window.scrollY - 72;
   if (window.scrollY > top) window.scrollTo({ top });
 }
