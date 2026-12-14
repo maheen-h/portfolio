@@ -12,7 +12,7 @@ export function createSampleAnalysis(): { analysisId: string } {
   const { profile } = getDb();
   if (!profile) throw new Error("Not signed in");
   const intake = profile.intake;
-  // The original fetched live exchange rates for non-INR currencies; this edition uses the sample rates only.
+  // The original fetched live exchange rates for other currencies; this edition uses the sample rates only.
   const fx: FxTable = SAMPLE_FX;
   const id = uid();
   const evidence = SAMPLE_EVIDENCE.map((e) => ({ ...e }));

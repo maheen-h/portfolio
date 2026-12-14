@@ -26,7 +26,7 @@ export type Expert = { id: string; name: string; category: ExpertCategory; servi
 
 type Db = { session: { userId: string } | null; profile: Profile | null; analyses: Analysis[]; roadmaps: Roadmap[]; steps: Step[] };
 
-const KEY = "gp-portfolio-demo-v1";
+const KEY = "gp-portfolio-demo-v2";
 const empty: Db = { session: null, profile: null, analyses: [], roadmaps: [], steps: [] };
 
 export let storageAvailable = true;

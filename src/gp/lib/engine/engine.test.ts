@@ -49,8 +49,8 @@ describe("acceptance: same degree and career, different households", () => {
   });
 
   it("explains which routes change when savings change", () => {
-    const richer = rankRoutes(SAMPLE_ROUTES, { ...SAMPLE_PROFILE_FAMILY, finances: { ...SAMPLE_PROFILE_FAMILY.finances, savings: 6000000 } }, SAMPLE_FX, SAMPLE_EVIDENCE);
-    const changes = diffRankings(family, richer, "INR");
+    const richer = rankRoutes(SAMPLE_ROUTES, { ...SAMPLE_PROFILE_FAMILY, finances: { ...SAMPLE_PROFILE_FAMILY.finances, savings: 71000 } }, SAMPLE_FX, SAMPLE_EVIDENCE);
+    const changes = diffRankings(family, richer, "USD");
     expect(changes.length).toBeGreaterThan(0);
   });
 });

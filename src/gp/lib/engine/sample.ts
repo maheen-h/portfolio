@@ -5,8 +5,8 @@ export const SAMPLE_NOTICE =
   "Sample analysis — figures are illustrative examples for demonstration and have not been checked against live sources. Do not rely on them for decisions.";
 
 export const SAMPLE_FX: FxTable = {
-  base: "INR",
-  rates: { CAD: 0.0163, EUR: 0.0109, AUD: 0.0181, GBP: 0.0093, USD: 0.0118 },
+  base: "USD",
+  rates: { CAD: 1.38, EUR: 0.92, AUD: 1.53, GBP: 0.79, INR: 84.7 },
   asOf: null,
   source: "Illustrative sample rates",
   sourceUrl: null,
@@ -217,9 +217,9 @@ export const SAMPLE_ROUTES: RouteResearch[] = [
 const base: Intake = {
   starting: { citizenship: "India", residence: "India", age: 29, movingWindow: "6_12" },
   education: { highestLevel: "Bachelor's", field: "Civil Engineering", institution: "University of Mumbai", awardCountry: "India", graduationYear: "2019", grades: "First class", licenses: "" },
-  career: { currentRole: "Site engineer", yearsExperience: 5, responsibilities: "Site supervision, quantity estimation, contractor coordination", skills: "AutoCAD, STAAD Pro, project scheduling", targetOccupation: "Civil engineer", willingToRetrain: "unsure", currentMonthlyIncome: 90000 },
+  career: { currentRole: "Site engineer", yearsExperience: 5, responsibilities: "Site supervision, quantity estimation, contractor coordination", skills: "AutoCAD, STAAD Pro, project scheduling", targetOccupation: "Civil engineer", willingToRetrain: "unsure", currentMonthlyIncome: 1100 },
   language: { entries: [{ language: "English", proficiency: "advanced", test: "", score: "", testDate: "" }] },
-  finances: { currency: "INR", savings: 4000000, householdIncomeMonthly: 90000, monthlySavings: 60000, maxBorrowing: 0, fundingNeeds: "" },
+  finances: { currency: "USD", savings: 47000, householdIncomeMonthly: 1100, monthlySavings: 700, maxBorrowing: 0, fundingNeeds: "" },
   family: { movingWith: "alone", mustMoveTogether: false, spouseOccupation: "", spouseNeedsWorkImmediately: "no", childrenAges: "" },
   destination: { preferred: [], excluded: [], openToSuggestions: true, routeTypes: [], routeTypesOpen: true, locationPrefs: "", supportNetwork: "" },
   goals: { desiredCareer: "Senior civil / structural engineer", incomeGoal: "", wantsPermanentResidence: "yes", acceptableYearsBeforeProgress: 2 },
@@ -232,7 +232,7 @@ export const SAMPLE_PROFILE_SOLO: Intake = base;
 /** Acceptance-test persona B: spouse + child, limited savings, spouse must work. */
 export const SAMPLE_PROFILE_FAMILY: Intake = {
   ...base,
-  finances: { ...base.finances, savings: 800000, monthlySavings: 25000, householdIncomeMonthly: 110000, maxBorrowing: 500000 },
+  finances: { ...base.finances, savings: 9400, monthlySavings: 300, householdIncomeMonthly: 1300, maxBorrowing: 5900 },
   family: { movingWith: "partner_children", mustMoveTogether: true, spouseOccupation: "Accountant", spouseNeedsWorkImmediately: "yes", childrenAges: "4" },
   priorities: { mustHaves: ["move_together", "spouse_work"], ranked: ["affordability", "family_fit", "career_fit"] },
 };

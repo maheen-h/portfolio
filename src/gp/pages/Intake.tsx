@@ -24,7 +24,7 @@ const STEPS = [
   { id: "priorities", title: "Priorities", blurb: "Must-haves exclude routes; your top three order the rest." },
 ] as const;
 
-const CURRENCIES = ["INR", "PKR", "BDT", "NGN", "KES", "GHS", "EGP", "PHP", "IDR", "VND", "BRL", "MXN", "COP", "ZAR", "LKR", "NPR", "USD", "EUR", "GBP"];
+const CURRENCIES = ["USD", "INR", "PKR", "BDT", "NGN", "KES", "GHS", "EGP", "PHP", "IDR", "VND", "BRL", "MXN", "COP", "ZAR", "LKR", "NPR", "EUR", "GBP"];
 
 export default function IntakePage() {
   const profile = useDb((d) => d.profile)!;
@@ -155,7 +155,7 @@ export default function IntakePage() {
               <NumberField label="Household income per month" suffix={intake.finances.currency} value={intake.finances.householdIncomeMonthly} onChange={(v) => update("finances", { householdIncomeMonthly: v })} />
               <NumberField label="How much you can save each month" suffix={intake.finances.currency} value={intake.finances.monthlySavings} onChange={(v) => update("finances", { monthlySavings: v })} />
               <NumberField label="Maximum you're willing to borrow" suffix={intake.finances.currency} hint="0 if you don't want to borrow." value={intake.finances.maxBorrowing} onChange={(v) => update("finances", { maxBorrowing: v })} />
-              <div className="sm:col-span-2"><AreaField label="Funding needs or notes" value={intake.finances.fundingNeeds} onChange={(v) => update("finances", { fundingNeeds: v })} placeholder="e.g. Family can contribute ₹2 lakh next year; need a scholarship for study routes" /></div>
+              <div className="sm:col-span-2"><AreaField label="Funding needs or notes" value={intake.finances.fundingNeeds} onChange={(v) => update("finances", { fundingNeeds: v })} placeholder="e.g. Family can contribute $2,500 next year; need a scholarship for study routes" /></div>
             </div>
           )}
 

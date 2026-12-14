@@ -14,8 +14,8 @@ import { SAMPLE_EVIDENCE, SAMPLE_FX, SAMPLE_NOTICE, SAMPLE_PROFILE_FAMILY, SAMPL
 
 
 const PERSONAS = {
-  solo: { label: "Moving alone, ₹40 lakh saved", intake: SAMPLE_PROFILE_SOLO },
-  family: { label: "Spouse + child, ₹8 lakh saved, spouse must work", intake: SAMPLE_PROFILE_FAMILY },
+  solo: { label: "Moving alone, $47,000 saved", intake: SAMPLE_PROFILE_SOLO },
+  family: { label: "Spouse + child, $9,400 saved, spouse must work", intake: SAMPLE_PROFILE_FAMILY },
 } as const;
 
 export default function Landing() {
@@ -103,7 +103,7 @@ export default function Landing() {
                 </span>
                 <span className="hidden text-right sm:block">
                   <span className="eyebrow block">Upfront</span>
-                  <span className="font-mono">{fmt(r.calc.upfrontTotal, "INR")}</span>
+                  <span className="font-mono">{fmt(r.calc.upfrontTotal, "USD")}</span>
                 </span>
                 <span className="hidden text-right sm:block">
                   <span className="eyebrow block">Feasible in</span>
@@ -150,7 +150,7 @@ export default function Landing() {
       <Dialog open={!!openRoute} onOpenChange={(o) => !o && setOpenRoute(null)}>
         <DialogContent label="Recommendation reasoning" className="max-h-[90vh] max-w-4xl overflow-y-auto p-0">
           <DialogHeader className="sr-only"><DialogTitle>Recommendation reasoning</DialogTitle><DialogDescription>Why this route ranks here</DialogDescription></DialogHeader>
-          {openRoute && <RouteCard r={openRoute} evidence={SAMPLE_EVIDENCE} currency="INR" sample defaultOpen />}
+          {openRoute && <RouteCard r={openRoute} evidence={SAMPLE_EVIDENCE} currency="USD" sample defaultOpen />}
         </DialogContent>
       </Dialog>
     </div>
