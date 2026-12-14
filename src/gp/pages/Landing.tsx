@@ -30,16 +30,16 @@ export default function Landing() {
       <SiteHeader />
       <section className="relative overflow-hidden bg-hero">
         <div className="pointer-events-none absolute inset-0 grid-paper opacity-60 [mask-image:linear-gradient(to_bottom,black,transparent)]" />
-        <div className="relative mx-auto max-w-6xl px-5 pb-16 pt-16 sm:pt-24">
-          <p className="eyebrow animate-rise">Relocation planning for people in emerging markets</p>
-          <h1 tabIndex={-1} className="outline-none animate-rise mt-4 max-w-4xl font-display text-5xl leading-[1.02] sm:text-7xl">
-            You know you want to move abroad. <span className="italic text-primary">Find a path you can trust.</span>
+        <div className="relative mx-auto max-w-6xl px-5 pb-16 pt-16 text-center sm:pt-24">
+          <p className="eyebrow animate-rise">For people in emerging markets</p>
+          <h1 tabIndex={-1} className="outline-none animate-rise mx-auto mt-4 max-w-4xl font-display text-5xl leading-[1.02] sm:text-7xl">
+            Move abroad, <span className="italic text-primary">on your terms.</span>
           </h1>
-          <p className="animate-rise mt-6 max-w-2xl text-lg text-muted-foreground">
-            Tell us about your degree, career, savings and family. We research current official sources, compare realistic routes,
-            calculate what each one really costs your household — and turn the one you choose into a step-by-step roadmap.
+          <p className="animate-rise mt-6 text-lg font-semibold">No more relying on biased visa consultants.</p>
+          <p className="animate-rise mx-auto mt-3 max-w-2xl text-lg text-muted-foreground">
+            Tell us about your education, career, savings and family. We compare realistic routes by cost, timing and fit, then map every step.
           </p>
-          <div className="animate-rise mt-8 flex flex-wrap gap-3">
+          <div className="animate-rise mt-8 flex flex-wrap justify-center gap-3">
             {user ? (
               <Button asChild variant="ink" size="xl"><Link to="/dashboard">Open my plan <ArrowRight /></Link></Button>
             ) : (
@@ -47,12 +47,12 @@ export default function Landing() {
             )}
             <Button variant="quiet" size="xl" onClick={() => sampleRef.current?.scrollIntoView({ behavior: "smooth", block: "start" })}>See a sample comparison</Button>
           </div>
-          <div className="mt-12 grid gap-4 sm:grid-cols-4">
+          <div className="mt-12 grid gap-4 text-left sm:grid-cols-4">
             {[
-              [BookOpenCheck, "Sourced, dated evidence", "Every rule and statistic links to where it came from."],
-              [Calculator, "Real household costs", "Fees per person, proof of funds, funding gap by milestone."],
-              [Scale, "Explainable ranking", "See why #1 is #1 — and what would change it."],
-              [Map, "A roadmap you can act on", "What to verify before you pay anything."],
+              [BookOpenCheck, "Sourced evidence", "Every rule links to its source."],
+              [Calculator, "Real costs", "What each route costs your household."],
+              [Scale, "Clear ranking", "See why #1 is #1."],
+              [Map, "Step-by-step roadmap", "Know what to check before you pay."],
             ].map(([Icon, t, d]) => {
               const I = Icon as typeof BookOpenCheck;
               return (
@@ -73,7 +73,7 @@ export default function Landing() {
             <Badge variant="sample">Sample comparison</Badge>
             <h2 className="mt-3 font-display text-4xl">Same degree. Same career. Different households.</h2>
             <p className="mt-2 max-w-2xl text-muted-foreground">
-              Two civil engineers from Mumbai. Switch between them to see how family and savings change costs, timing and the ranking.
+              Two engineers from Mumbai. Switch to see how family and savings change the ranking.
             </p>
           </div>
           <div className="flex rounded-lg border border-border bg-card p-1 shadow-card" role="tablist">
@@ -131,7 +131,7 @@ export default function Landing() {
             <ShieldCheck className="h-6 w-6 text-signal" />
             <h2 className="mt-3 font-display text-4xl">Partners never buy a ranking.</h2>
             <p className="mt-3 max-w-xl opacity-80">
-              We show vetted experts only at the step where they help — credential evaluation, financing, legal checks, training. Partner availability, referral fees and school commissions have zero influence on how routes are ranked. You can always complete a step yourself.
+              Vetted experts appear only where they help. Referral fees never change the ranking.
             </p>
           </div>
           <div className="flex items-end">

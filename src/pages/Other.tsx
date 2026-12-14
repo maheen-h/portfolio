@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { Page } from '../components/Layout';
+import { Reveal } from '../components/Reveal';
 import { ButtonLink } from '../components/Bits';
 import { featuredDemo } from '../content/lab';
 import { getProject } from '../content/projects';
@@ -7,7 +8,7 @@ import { site } from '../content/site';
 
 function PageHeader({ title, children, wide }: { title: string; children?: ReactNode; wide?: boolean }) {
   return (
-    <header className="pb-10 pt-14 sm:pt-20">
+    <header className="enter pb-10 pt-14 sm:pt-20">
       <h1 tabIndex={-1} className="display text-[2.5rem] font-semibold leading-tight tracking-tight outline-none sm:text-[3.25rem]">{title}</h1>
       {children && <div className={`mt-4 ${wide ? 'max-w-[54rem]' : 'max-w-2xl'} text-[17px] leading-relaxed text-ink/85`}>{children}</div>}
     </header>
@@ -103,8 +104,8 @@ export function About() {
         <p>I build AI products that turn complex information into clear decisions. I work on B2B SaaS, hands-on from customer discovery to requirements, delivery and rollout.</p><p className="mt-4">Three habits shape how I work.</p>
       </PageHeader>
       <ul className="grid gap-4 md:grid-cols-3" aria-label="How I work">
-        {traits.map((t) => (
-          <li key={t.title} className="rounded-[10px] border border-rule bg-sheet p-6">
+        {traits.map((t, i) => (
+          <li key={t.title} className="reveal-li rounded-[10px] border border-rule bg-sheet p-6 enter" style={{ animationDelay: `${300 + i * 120}ms` }}>
             <h2 className="display text-[1.25rem] font-semibold leading-snug">{t.title}</h2>
             <p className="mt-1 text-[13.5px] text-ledger">{t.where}</p>
             <p className="mt-3 text-[15px] leading-relaxed text-ink/80">{t.text}</p>

@@ -1,4 +1,5 @@
 import { Page } from '../components/Layout';
+import { Reveal } from '../components/Reveal';
 import { ProjectPanel } from '../components/Visuals';
 import { FilterChips, matches, useProjectFilter } from '../components/Projects';
 import { projects } from '../content/projects';
@@ -49,7 +50,7 @@ export default function Work() {
 
   return (
     <Page>
-      <header className="grid gap-8 pb-10 pt-12 sm:pt-16 lg:grid-cols-12 lg:items-end lg:pb-14">
+      <header className="enter grid gap-8 pb-10 pt-12 sm:pt-16 lg:grid-cols-12 lg:items-end lg:pb-14">
         <div className="lg:col-span-7">
           <h1 tabIndex={-1} className="display text-[46px] font-semibold leading-[1] outline-none sm:text-[64px]">Work</h1>
           <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-ink/80 sm:text-[18px]">
@@ -79,9 +80,11 @@ export default function Work() {
       {major.length > 0 && (
         <section aria-labelledby="featured-h" className="border-t border-rule pt-10 sm:pt-12">
           <h2 id="featured-h" className="display text-[26px] font-semibold sm:text-[30px]">Featured case studies</h2>
-          <ul className="mt-8 grid gap-x-8 gap-y-14 md:grid-cols-3 lg:gap-x-10">
-            {major.map((p) => <WorkCard key={p.slug} p={p} featured />)}
-          </ul>
+          <Reveal>
+            <ul className="mt-8 grid gap-x-8 gap-y-14 md:grid-cols-3 lg:gap-x-10">
+              {major.map((p) => <WorkCard key={p.slug} p={p} featured />)}
+            </ul>
+          </Reveal>
         </section>
       )}
 
